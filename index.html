@@ -177,11 +177,11 @@ section{padding:clamp(64px,8vw,120px) 0;position:relative}
 
 /* depoimentos */
 .car{overflow:hidden;margin-top:clamp(32px,5vw,56px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.car .track{display:flex;gap:22px;width:max-content;animation:marq 110s linear infinite;padding:8px 0 24px}
+.car .track{display:flex;align-items:center;gap:22px;width:max-content;animation:marq 110s linear infinite;padding:8px 0 24px}
 .car:hover .track,.car:focus-within .track{animation-play-state:paused}
-.dp{flex:0 0 clamp(230px,20vw,320px);background:var(--card);border-radius:20px;padding:12px;border:1.5px solid #C6D5D1;align-self:flex-start;cursor:zoom-in;transition:transform .3s var(--ease),box-shadow .3s;text-align:left;font:inherit}
+.dp{flex:0 0 clamp(240px,20vw,360px);background:var(--card);border-radius:20px;padding:12px;border:1.5px solid #C6D5D1;cursor:zoom-in;transition:transform .3s var(--ease),box-shadow .3s;text-align:left;font:inherit}
 .dp:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 20px 40px rgba(40,75,72,.15)}
-.dp img{width:100%;height:clamp(300px,23vw,400px);object-fit:cover;object-position:top;border-radius:10px;background:#ECE8E0}
+.dp img{width:100%;height:auto;max-height:440px;object-fit:contain;object-position:top;border-radius:10px;background:#ECE8E0}
 .dp span{display:block;font:600 .85em 'Poppins';color:var(--g);margin:12px 4px 2px}
 
 /* faq */
