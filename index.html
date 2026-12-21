@@ -1,866 +1,726 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LM Consultoria - Emagrecimento &amp; Hipertrofia</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medeiros · Treino &amp; Nutrição | Consultoria online com Lucas Medeiros</title>
+<meta name="description" content="Consultoria online de treino e nutrição com plano sob medida e acompanhamento toda semana. Conheça os resultados dos alunos e como funciona o acompanhamento.">
+<meta name="theme-color" content="#284B48">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Medeiros · Treino &amp; Nutrição">
+<meta property="og:title" content="Medeiros · Treino &amp; Nutrição | Consultoria online com Lucas Medeiros">
+<meta property="og:description" content="Consultoria online de treino e nutrição com plano sob medida e acompanhamento toda semana.">
+<meta property="og:url" content="https://www.lmconsultoria.fit/">
+<meta property="og:image" content="https://www.lmconsultoria.fit/images/og-medeiros.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#1a1718">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;500;600;700;800&display=swap">
-<link rel="preload" as="image" href="images/lucas.webp">
-<script>document.documentElement.classList.add('hero-wait');</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,600&family=Jost:wght@300;400;500&display=swap">
 <style>
-  :root{
-    --bg:#1a1718;
-    --surface:#252122;
-    --surface-2:#302b2c;
-    --line:#3d3738;
-    --text:#f4efec;
-    --text-muted:#a99f9c;
-    --accent:#e51c3d;
-    --accent-deep:#8f0f26;
-    --accent-soft:#3a1a20;
-    --ease:cubic-bezier(.16,1,.3,1);
-    color-scheme: dark;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0; background:var(--bg); color:var(--text);
-    font-family:'Archivo', ui-sans-serif, system-ui, sans-serif;
-    -webkit-font-smoothing:antialiased;
-    padding-inline:20px; overflow-x:hidden;
-  }
-  .wrap{max-width:760px; margin:0 auto;}
-  h1,h2,h3{font-family:'Bebas Neue', ui-sans-serif, sans-serif; font-weight:400; letter-spacing:.01em; text-wrap:balance; margin:0;}
-  p{margin:0;}
-  a{color:inherit;}
-  img{max-width:100%; display:block;}
-  :focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px;}
+/* Site institucional da Medeiros (treino & nutrição). */
+:root{
+  --g:#284B48;--gd:#1B3532;--mint:#DDE7E4;--paper:#F7F5EF;--card:#FFFDF8;
+  --gold:#B98A3E;--gold-l:#D9B26A;--gold-d:#8A6424;--ink:#1F2B2A;--soft:#55625F;--on:#C5D5D1;--cream:#F4F1EA;
+  --r:24px;--pad:clamp(20px,6vw,112px);--max:1240px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 clamp(16px,1.12vw,19px)/1.55 'Jost',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Poppins',Arial,sans-serif;margin:0;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,56px);font-weight:700;color:var(--g)}
+h3{font-size:clamp(18px,1.4vw,23px);font-weight:600;color:var(--g)}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(72px,11vw,150px) 0;position:relative}
+.dark{background:var(--g);color:var(--cream)}.dark h2,.dark h3{color:var(--cream)}
+.mint{background:var(--mint)}
+.eb{font-weight:500;letter-spacing:.22em;text-transform:lowercase;font-size:clamp(14px,1.05vw,17px);color:var(--gold-d);margin-bottom:14px}
+.dark .eb{color:var(--gold-l)}
+.lead{color:var(--soft);font-size:clamp(17px,1.3vw,22px);max-width:36em;margin-top:18px}
+.dark .lead{color:var(--on)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 28px;border-radius:999px;font:600 16px 'Poppins';text-decoration:none;cursor:pointer;border:0;transition:transform .25s var(--ease),box-shadow .25s,background-color .25s}
+.btn:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:var(--gold);color:var(--ink);box-shadow:0 10px 26px rgba(185,138,62,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(185,138,62,.45)}
+.btn-line{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-green{background:var(--g);color:var(--cream)}
+.btn-green:hover{transform:translateY(-2px);background:var(--gd)}
+.btn .arr{transition:transform .25s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
 
-  /* ---------- Header ---------- */
-  header{
-    max-width:1100px; margin:0 auto;
-    display:flex; align-items:center; justify-content:space-between; gap:16px;
-    padding-block:18px 0;
-  }
-  header img{width:42px; height:42px; border-radius:10px;}
+/* revelar ao rolar */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
+.rv.in{opacity:1;transform:none}
 
-  /* ---------- Hero ---------- */
-  .hero{padding-block:8px 34px; text-align:center;}
-  .hero-figure{
-    position:relative; height:clamp(360px, 100vw, 470px);
-    display:flex; justify-content:center; align-items:flex-end;
-    margin-inline:-20px; overflow:hidden;
-  }
-  /* luz de estúdio atrás do Lucas */
-  .hero-figure::before{
-    content:""; position:absolute; left:50%; top:46%; width:520px; height:520px;
-    transform:translate(-50%,-50%); border-radius:50%;
-    background:radial-gradient(circle, rgba(229,28,61,.30) 0%, rgba(229,28,61,.08) 45%, transparent 70%);
-  }
-  .hero-mark{
-    position:absolute; left:50%; top:0;
-    font-family:'Bebas Neue',sans-serif; line-height:.8; letter-spacing:-.02em;
-    font-size:clamp(250px, 78vw, 400px);
-    background:linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 55%, rgba(143,15,38,0) 92%);
-    -webkit-background-clip:text; background-clip:text; color:transparent;
-    transform:translate(-50%, var(--mark-y, 0px));
-    user-select:none; pointer-events:none;
-  }
-  .hero-photo{
-    position:relative; width:auto; height:92%;
-    transform:translateY(var(--photo-y, 0px));
-    -webkit-mask-image:linear-gradient(180deg, #000 62%, transparent 94%);
-            mask-image:linear-gradient(180deg, #000 62%, transparent 94%);
-  }
-  .hero-name{
-    position:absolute; left:0; right:0; bottom:14px; z-index:1;
-    font-size:12.5px; color:var(--text-muted);
-  }
-  .hero-name strong{display:block; font-size:15px; color:var(--text); font-weight:700;}
+/* topo */
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0);z-index:60}
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;transition:background-color .35s,box-shadow .35s,color .35s,height .35s;height:84px;color:var(--cream)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:28px}
+.hdr.solid{background:rgba(247,245,239,.55);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 1px 0 rgba(40,75,72,.10);color:var(--g);height:68px}
+.hdr.solid.on-dark{background:rgba(27,53,50,.45);box-shadow:0 1px 0 rgba(244,241,234,.10);color:var(--cream)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;flex-shrink:0}
+.logo b{font:700 20px 'Poppins'}
+.logo i{font-style:normal;font-weight:300;letter-spacing:.3em;font-size:11px;opacity:.85}
+.hdr .logo svg{width:auto;height:34px}
+.lw{display:flex;flex-direction:column;line-height:1}
+.lw b{line-height:.95}
+.lw i{margin-top:3px;font-size:10.5px;letter-spacing:.26em}
+.nav{display:flex;gap:clamp(16px,1.8vw,26px);margin-left:auto}
+.nav a{white-space:nowrap;text-decoration:none;font-weight:500;font-size:15px;position:relative;padding:6px 0;opacity:.85}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover,.nav a.act{opacity:1}.nav a:hover::after,.nav a.act::after{transform:scaleX(1)}
+.hdr .btn{height:44px;padding:0 20px;font-size:14px;white-space:nowrap;flex-shrink:0}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:transparent;color:inherit;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:currentColor;margin:5px auto;transition:transform .3s,opacity .3s}
+.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
-  .hero-copy h1{font-size:clamp(40px,10vw,58px); line-height:.98; margin-block-start:18px;}
-  .hero-copy h1 em{font-style:normal; color:var(--accent);}
-  .hero-copy > p{
-    color:var(--text-muted); font-size:16px; line-height:1.6; max-width:46ch;
-    margin:16px auto 0;
-  }
-  .stat-row{display:flex; justify-content:center; gap:28px; margin-block-start:26px; flex-wrap:wrap;}
-  .stat .n{font-family:'Bebas Neue',sans-serif; font-size:34px; line-height:1;}
-  .stat .l{font-size:12px; color:var(--text-muted); margin-block-start:4px;}
+/* hero */
+.hero{min-height:100svh;padding:120px 0 60px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(120% 90% at 80% 30%,#2F5753 0%,var(--g) 45%,var(--gd) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:4vw;align-items:center;width:100%}
+.hero .wrap>div:first-child{position:relative;z-index:2}
+.hero h1{font-size:clamp(44px,5.6vw,96px);font-weight:700;color:var(--cream)}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+.hero h1 .w>span{display:inline-block;transform:translateY(110%);animation:wup .9s var(--ease) forwards;animation-delay:calc(var(--i)*90ms + 200ms)}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--mint)}
+@keyframes wup{to{transform:none}}
+.hero .lead{animation:fade 1s var(--ease) .9s both}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;animation:fade 1s var(--ease) 1.05s both}
+.hero .who{margin-top:30px;color:var(--on);animation:fade 1s var(--ease) 1.2s both}
+.hero .who b{font-family:'Poppins';font-weight:600;color:var(--cream)}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.fig{position:relative;height:min(82vh,820px);display:flex;align-items:flex-end;justify-content:center}
+.fig .mk{position:absolute;left:50%;top:-18%;height:120%;width:auto;aspect-ratio:1;transform:translateX(-50%);overflow:visible;z-index:0;-webkit-mask-image:linear-gradient(#000 79%,transparent 85%);mask-image:linear-gradient(#000 79%,transparent 85%)}
+.mk polyline{fill:none;stroke:var(--cream);stroke-width:20;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.45,0,.2,1) .2s forwards}
+.mk .m1{opacity:.95}.mk .m2{opacity:.5}
+@keyframes draw{to{stroke-dashoffset:0}}
+.fig img{position:relative;z-index:1;height:96%;width:auto;max-width:none;clip-path:polygon(0 0,100% 0,100% 100%,24.6% 100%,24.6% 77.4%,0 77.4%);-webkit-mask-image:linear-gradient(#000 84%,transparent 100%);mask-image:linear-gradient(#000 84%,transparent 100%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.28));opacity:0;animation:photo 1.2s cubic-bezier(.45,0,.2,1) .6s forwards;will-change:transform}
+@keyframes photo{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:var(--on);font-size:13px;letter-spacing:.2em;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;animation:fade 1s 1.6s both}
+.cue i{width:22px;height:36px;border:1.5px solid currentColor;border-radius:12px;position:relative}
+.cue i::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:currentColor;animation:wheel 1.6s ease-in-out infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
 
-  /* Entrada única: logo LM, depois o Lucas, depois o texto */
-  @keyframes rise{from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:none;}}
-  @keyframes mark-in{from{opacity:0; scale:.92;} to{opacity:1; scale:1;}}
-  /* a foto usa "translate" (não "transform") para não travar o movimento na rolagem */
-  @keyframes photo-in{from{opacity:0; translate:0 36px;} to{opacity:1; translate:0 0;}}
-  /* curva uniforme (acelera e desacelera devagar), para o movimento aparecer o tempo todo */
-  .hero{--ease-hero:cubic-bezier(.45,0,.2,1);}
-  .hero-mark{animation:mark-in 1.6s var(--ease-hero) both;}
-  .hero-photo{animation:photo-in 1.8s var(--ease-hero) .4s both;}
-  .hero-name{animation:rise 1s var(--ease-hero) 1.3s both;}
-  .hero-copy{animation:rise 1.1s var(--ease-hero) .9s both;}
-  /* segura a entrada até a foto carregar (a classe só existe com JS ligado) */
-  .hero-wait .hero-mark, .hero-wait .hero-photo, .hero-wait .hero-name, .hero-wait .hero-copy{animation-play-state:paused;}
+/* faixa */
+.strip{background:var(--gold);color:var(--ink);padding:18px 0;overflow:hidden}
+.strip .tk{display:flex;gap:48px;width:max-content;animation:marq 38s linear infinite;font:600 clamp(15px,1.2vw,19px) 'Poppins';white-space:nowrap}
+.strip .tk span::after{content:"✦";margin-left:48px;opacity:.55}
+@keyframes marq{to{transform:translateX(-50%)}}
 
-  /* ---------- CTA ---------- */
-  .cta-btn{
-    display:inline-flex; align-items:center; gap:10px;
-    background:var(--accent); color:#fff; text-decoration:none;
-    font-weight:800; font-size:15.5px;
-    padding:16px 30px; border-radius:8px; margin-block-start:26px;
-    box-shadow:0 10px 24px -10px rgba(229,28,61,.6);
-    transition:background-color .15s ease, transform .15s ease;
-  }
-  .cta-btn:hover{background:#f02a4a; transform:translateY(-1px);}
-  .cta-btn svg{width:19px; height:19px; flex:none;}
-  .cta-wrap{display:flex; justify-content:center;}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(32px,5vw,56px)}
+.card{background:var(--card);border:1.5px solid #D3DEDA;border-radius:var(--r);padding:clamp(22px,2.4vw,36px);transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 46px rgba(40,75,72,.14);border-color:var(--gold-l)}
+.card p{color:var(--soft);margin-top:10px}
+.ico{width:52px;height:52px;border-radius:16px;background:var(--mint);color:var(--g);display:grid;place-items:center;margin-bottom:18px}
+.ico svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mint .card .ico{background:var(--paper)}
+.big{font:700 clamp(56px,6.4vw,112px)/1 'Poppins';color:var(--cream)}
+.stat{border-top:3px solid var(--gold);padding-top:26px}
+.stat p{color:var(--on);margin-top:8px}
+.stat h3{margin-top:10px}
 
-  /* ---------- Seções ---------- */
-  .section{padding-block:56px 0;}
-  .section-head{text-align:center; margin-block-end:24px;}
-  .section-head h2{font-size:clamp(30px,7vw,40px);}
-  .section-head p{color:var(--text-muted); font-size:14.5px; line-height:1.55; margin-block-start:8px;}
+/* resultados */
+#resultados{padding:clamp(56px,6vw,88px) 0}
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ba{position:relative;height:min(76vh,720px);width:auto;max-width:100%;aspect-ratio:3/5;border-radius:var(--r);overflow:hidden;touch-action:pan-y;cursor:ew-resize;--pos:50%;justify-self:center;box-shadow:0 30px 60px rgba(0,0,0,.32);user-select:none;background:var(--gd)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:opacity .45s}
+.ba .af{clip-path:inset(0 0 0 var(--pos))}
+.ba .ln{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--cream)}
+.ba .hd{position:absolute;top:50%;left:var(--pos);width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--cream);color:var(--g);display:grid;place-items:center;font-size:20px;font-weight:700;border:0;box-shadow:0 6px 20px rgba(0,0,0,.3);cursor:ew-resize}
+.ba .lb{position:absolute;top:16px;padding:6px 14px;border-radius:999px;background:rgba(27,53,50,.75);color:var(--cream);font-size:14px}
+.ba .l1{left:16px}.ba .l2{right:16px}
+.thumbs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:32px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--gd);cursor:pointer;opacity:.55;transition:opacity .25s,border-color .25s,transform .25s}
+.thumbs button:hover{opacity:.9;transform:translateY(-2px)}
+.thumbs button[aria-pressed=true]{opacity:1;border-color:var(--gold)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.res .hint{margin-top:18px;color:var(--on);font-size:14px;display:flex;align-items:center;gap:10px}
+.res .hint i{display:inline-block;width:34px;height:3px;border-radius:2px;background:rgba(197,213,209,.25);position:relative;overflow:hidden}
+.res .hint i::after{content:"";position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(var(--t,0))}
 
-  /* ---------- Antes e depois (slider) ---------- */
-  .gallery{display:grid; gap:14px; max-width:420px; margin:0 auto;}
-  .ba-layer img{transition:opacity .25s ease;}
-  .ba.swapping .ba-layer img{opacity:0;}
-  .ba-thumbs{
-    display:flex; gap:8px; overflow-x:auto; scrollbar-width:none;
-    margin-inline:-20px; padding:2px 20px; scroll-padding-inline:20px;
-  }
-  .ba-thumbs::-webkit-scrollbar{display:none;}
-  .ba-thumb{
-    flex:0 0 64px; height:64px; padding:0; border-radius:10px; overflow:hidden; cursor:pointer;
-    border:2px solid transparent; background:#000; opacity:.5; transition:opacity .2s ease, border-color .2s ease;
-  }
-  .ba-thumb img{width:100%; height:100%; object-fit:cover;}
-  .ba-thumb:hover{opacity:.85;}
-  .ba-thumb[aria-pressed="true"]{border-color:var(--accent); opacity:1;}
-  .ba{
-    --pos:50%;
-    position:relative; aspect-ratio:3/5; border-radius:14px; overflow:hidden;
-    background:#000; touch-action:pan-y; cursor:ew-resize; user-select:none;
-  }
-  .ba-layer{position:absolute; inset:0; overflow:hidden;}
-  .ba-layer img{
-    position:absolute; inset:0; width:100%; height:100%;
-    object-fit:cover; pointer-events:none;
-  }
-  .ba-after{clip-path:inset(0 0 0 var(--pos));}
-  .ba-label{
-    position:absolute; top:12px; z-index:2;
-    font-size:12px; font-weight:700; padding:5px 10px; border-radius:99px;
-    background:rgba(26,23,24,.78); backdrop-filter:blur(4px);
-  }
-  .ba-label--before{left:12px;}
-  .ba-label--after{right:12px; color:#fff; background:var(--accent);}
-  .ba-handle{
-    position:absolute; top:0; bottom:0; left:var(--pos); z-index:3;
-    width:3px; margin-left:-1.5px; background:#fff;
-    border:0; padding:0; cursor:ew-resize;
-  }
-  .ba-handle::after{
-    content:""; position:absolute; top:50%; left:50%; width:42px; height:42px;
-    transform:translate(-50%,-50%); border-radius:50%;
-    background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/20px no-repeat;
-    box-shadow:0 4px 14px rgba(0,0,0,.45);
-  }
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,24px);margin-top:clamp(40px,6vw,72px);position:relative}
+.sline{position:absolute;top:33px;left:34px;right:calc(20% - 34px);height:3px;background:#D3DEDA;border-radius:2px}
+.sfill{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(var(--p,0));box-shadow:0 0 12px rgba(185,138,62,.55)}
+.st{position:relative;z-index:1}
+.st .dot{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font:700 24px 'Poppins';margin-bottom:20px;background:var(--paper);color:var(--soft);border:2px solid #C9D6D2;box-shadow:0 0 0 8px var(--paper);transition:background-color .4s,color .4s,border-color .4s}
+.st h3,.st p{opacity:.35;transition:opacity .5s}
+.st p{color:var(--soft);margin-top:8px;font-size:.95em}
+.st.lit .dot{background:var(--g);color:var(--cream);border-color:var(--gold)}
+.st.lit h3,.st.lit p{opacity:1}
+.st.lit:last-child .dot{background:var(--gold);color:var(--ink);box-shadow:0 0 0 8px var(--paper),0 0 0 14px rgba(185,138,62,.2)}
 
-  /* ---------- Como funciona (linha do tempo) ---------- */
-  .steps-wrap{position:relative; max-width:560px; margin:0 auto; --progress:1;}
-  .steps{list-style:none; margin:0; padding:0;}
-  /* trilho cinza + caminho vermelho que se desenha com a rolagem (JS posiciona e preenche) */
-  .steps-line{position:absolute; left:17px; width:2px; background:var(--line);}
-  .steps-fill{
-    position:absolute; inset:0; background:var(--accent);
-    transform-origin:top; transform:scaleY(var(--progress));
-    box-shadow:0 0 12px rgba(229,28,61,.6);
-  }
-  .steps-spark{
-    position:absolute; left:50%; top:calc(var(--progress) * 100%);
-    width:12px; height:12px; margin:-6px 0 0 -6px; border-radius:50%; background:#fff;
-    box-shadow:0 0 0 3px rgba(229,28,61,.55), 0 0 18px 6px rgba(229,28,61,.7);
-    opacity:var(--spark, 0); transition:opacity .3s ease;
-  }
-  .step-n::after{
-    content:""; position:absolute; inset:-2px; border-radius:50%;
-    border:2px solid var(--accent); opacity:0; pointer-events:none;
-  }
-  .step.pulse .step-n::after{animation:ring .9s var(--ease) both;}
-  @keyframes ring{from{opacity:.9; transform:scale(1);} to{opacity:0; transform:scale(2.2);}}
-  .step{display:flex; gap:18px; align-items:flex-start; padding-block:0 34px; position:relative;}
-  .step:last-child{padding-block-end:0;}
-  .step-n{
-    flex:none; width:36px; height:36px; border-radius:50%; position:relative; z-index:1;
-    background:var(--bg); border:2px solid var(--line); color:var(--text-muted);
-    font-family:'Bebas Neue',sans-serif; font-size:20px;
-    display:flex; align-items:center; justify-content:center; line-height:1;
-    transition:border-color .3s ease, background-color .3s ease, color .3s ease, box-shadow .3s ease;
-  }
-  .step-body{padding-block-start:4px; opacity:.35; transform:translateX(-6px); transition:opacity .45s var(--ease), transform .45s var(--ease);}
-  .step h3{font-family:'Archivo',sans-serif; font-weight:700; font-size:16px; letter-spacing:0;}
-  .step p{font-size:14.5px; line-height:1.55; color:var(--text-muted); margin-block-start:3px;}
-  .step.on .step-n{border-color:var(--accent); color:var(--text);}
-  .step.on .step-body{opacity:1; transform:none;}
-  .step:last-child.on .step-n{background:var(--accent); color:#fff; box-shadow:0 0 0 6px rgba(229,28,61,.18);}
+/* o que recebe */
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(32px,5vw,56px)}
 
-  /* ---------- Depoimentos (baralho: a carta de cima sai e volta pro fundo, sem fim) ---------- */
-  .t-stack{
-    position:relative; max-width:440px; margin:0 auto;
-    padding-top:30px; /* espaço para as cartas de trás aparecerem por cima */
-    height:calc(var(--stack-h, 360px) + 30px); touch-action:pan-y;
-  }
-  .testimonial-card{
-    position:absolute; left:0; right:0; top:30px;
-    background:var(--surface); border:1px solid var(--line); border-radius:16px;
-    padding:10px 10px 14px; transform-origin:50% 0;
-    box-shadow:0 18px 40px -18px rgba(0,0,0,.7);
-    transition:transform .65s var(--ease), opacity .65s var(--ease);
-    cursor:grab; user-select:none;
-    /* todas com a altura da maior, para as de trás não aparecerem embaixo */
-    height:var(--card-h, auto); display:flex; flex-direction:column;
-  }
-  .testimonial-card img{
-    width:100%; flex:1; min-height:0; object-fit:contain;
-    background:#0f0d0e; border-radius:10px; pointer-events:none;
-  }
-  .testimonial-card[data-depth="0"]{z-index:4;}
-  .testimonial-card[data-depth="1"]{z-index:3; transform:translateY(-15px) scale(.95) rotate(-2.5deg);}
-  .testimonial-card[data-depth="2"]{z-index:2; transform:translateY(-28px) scale(.9) rotate(2.5deg);}
-  .testimonial-card[data-depth="3"]{z-index:1; transform:translateY(-28px) scale(.9); opacity:0;}
-  .testimonial-card[data-depth="1"] img, .testimonial-card[data-depth="2"] img{filter:brightness(.55);}
-  .testimonial-card.leaving{transform:translateX(-115%) rotate(-14deg); opacity:0;}
-  .testimonial-card.leaving-right{transform:translateX(115%) rotate(14deg); opacity:0;}
-  .testimonial-card.dragging{transition:none; cursor:grabbing;}
-  .testimonial-tag{display:block; margin:12px 4px 0; font-size:12.5px; font-weight:600; color:var(--text-muted);}
-  .t-nav{display:flex; align-items:center; justify-content:center; gap:14px; margin-block-start:22px;}
-  .t-nav button{
-    width:40px; height:40px; border-radius:50%; cursor:pointer;
-    background:transparent; border:1px solid var(--line); color:var(--text);
-    font-size:18px; line-height:1;
-  }
-  .t-nav button:hover{border-color:var(--text-muted);}
+/* sobre */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,80px);align-items:center}
+.about .ph{position:relative;border-radius:32px;background:var(--g);overflow:hidden;aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center}
+.about .ph img{height:94%;width:auto;max-width:none;clip-path:polygon(0 0,100% 0,100% 100%,24.6% 100%,24.6% 77.4%,0 77.4%);-webkit-mask-image:linear-gradient(#000 84%,transparent 100%);mask-image:linear-gradient(#000 84%,transparent 100%);position:relative;z-index:1}
+.about .ph svg{position:absolute;inset:auto 0 0 0;width:100%;height:auto;opacity:.16;z-index:0}
+.about .ph svg polyline{fill:none;stroke:var(--cream);stroke-width:20;stroke-miterlimit:10}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:9px 16px;border-radius:999px;background:var(--card);border:1.5px solid #D3DEDA;color:var(--g);font-weight:500;font-size:.92em}
+.ph-note{display:inline-block;background:#EFE4CF;color:#6B4C17;border-radius:6px;padding:0 6px;font-size:.85em}
 
-  /* ---------- FAQ ---------- */
-  .faq{display:flex; flex-direction:column; gap:10px; max-width:640px; margin:0 auto;}
-  .faq-item{background:var(--surface); border:1px solid var(--line); border-radius:12px; overflow:hidden;}
-  .faq-item__q{
-    width:100%; display:flex; justify-content:space-between; align-items:center; gap:14px;
-    padding:17px 18px; font:700 14.5px 'Archivo',sans-serif;
-    text-align:left; color:var(--text); background:none; border:none; cursor:pointer;
-  }
-  .faq-item__icon{font-family:'Bebas Neue',sans-serif; color:var(--accent); font-size:24px; flex:none; line-height:1; transition:transform .3s ease;}
-  .faq-item.open .faq-item__icon{transform:rotate(45deg);}
-  .faq-item__a{
-    max-height:0; overflow:hidden; transition:max-height .35s ease, padding .35s ease;
-    padding:0 18px; font-size:14px; color:var(--text-muted); line-height:1.65;
-  }
-  .faq-item.open .faq-item__a{max-height:260px; padding:0 18px 17px;}
+/* depoimentos */
+.car{overflow:hidden;margin-top:clamp(32px,5vw,56px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.car .track{display:flex;gap:22px;width:max-content;animation:marq 110s linear infinite;padding:8px 0 24px}
+.car:hover .track,.car:focus-within .track{animation-play-state:paused}
+.dp{flex:0 0 clamp(230px,20vw,320px);background:var(--card);border-radius:20px;padding:12px;border:1.5px solid #C6D5D1;align-self:flex-start;cursor:zoom-in;transition:transform .3s var(--ease),box-shadow .3s;text-align:left;font:inherit}
+.dp:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 20px 40px rgba(40,75,72,.15)}
+.dp img{width:100%;max-height:440px;object-fit:contain;object-position:top;border-radius:10px;background:#ECE8E0}
+.dp span{display:block;font:600 .85em 'Poppins';color:var(--g);margin:12px 4px 2px}
 
-  /* ---------- Oferta ---------- */
-  .offer{
-    position:relative; overflow:hidden;
-    background:var(--surface); border:1px solid var(--line); border-radius:18px;
-    padding:38px 26px; text-align:center;
-  }
-  .offer::before{
-    content:""; position:absolute; left:50%; top:0; width:420px; height:260px;
-    transform:translate(-50%,-55%); border-radius:50%;
-    background:radial-gradient(circle, rgba(229,28,61,.22), transparent 70%);
-  }
-  .offer > *{position:relative;}
-  .offer h2{font-size:clamp(28px,6vw,36px); margin-block-end:12px;}
-  .offer p{color:var(--text-muted); font-size:15px; line-height:1.6; max-width:44ch; margin:0 auto;}
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,80px);align-items:start}
+.faq details{border-bottom:1.5px solid #D3DEDA}
+.faq summary{list-style:none;cursor:pointer;padding:24px 48px 24px 0;font:600 clamp(17px,1.3vw,21px) 'Poppins';color:var(--g);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-10px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);transition:transform .35s var(--ease)}
+.faq details[open] summary::after{transform:rotate(225deg);margin-top:-3px}
+.faq .ans{overflow:hidden;color:var(--soft)}
+.faq .ans p{padding:0 40px 24px 0}
 
-  /* ---------- Footer ---------- */
-  footer{
-    text-align:center; padding-block:36px 110px; color:var(--text-muted); font-size:12.5px;
-    border-top:1px solid var(--line); margin-block-start:56px;
-  }
-  footer .handle{color:var(--text); font-weight:700; text-decoration:none;}
-  footer .handle:hover{color:var(--accent);}
+/* cta final + rodapé */
+.final{text-align:center;overflow:hidden}
+.final .endmk{width:clamp(110px,12vw,170px);height:auto;margin:0 auto 26px;overflow:visible}
+.final .endmk polyline{animation:none}
+.final.in .endmk polyline{animation:draw 1.6s cubic-bezier(.45,0,.2,1) .1s forwards}
+.final h2{font-size:clamp(40px,5.4vw,92px)}
+.final .lead{margin:18px auto 0}
+.final .btn{margin-top:36px}
+footer{background:var(--gd);color:var(--on);padding:64px 0 40px;font-size:15px}
+.flogo{display:inline-flex;align-items:center;gap:14px;text-decoration:none;margin-bottom:18px;opacity:1!important}
+.flogo svg{height:54px;width:auto;flex-shrink:0}
+.flogo polyline{fill:none;stroke-width:22;stroke-miterlimit:10}
+.flogo span{display:flex;flex-direction:column;line-height:1}
+.flogo b{font:700 36px/.9 'Poppins';color:#F4F1EA;letter-spacing:-.01em}
+.flogo i{font-style:normal;font:300 20px/1 'Jost';color:#F4F1EA;letter-spacing:.5em;margin-top:-2px}
+footer a.cl{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ci{width:22px;height:22px;flex-shrink:0}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font:600 14px 'Poppins';color:var(--cream);letter-spacing:.08em;margin:0 0 14px;text-transform:uppercase}
+footer a{text-decoration:none;display:block;margin-bottom:8px;opacity:.85}footer a:hover{opacity:1;color:var(--cream)}
+footer .legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(221,231,228,.18);font-size:13px;line-height:1.7;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
-  /* ---------- CTA fixo no celular ---------- */
-  .sticky-cta{
-    position:fixed; left:0; right:0; bottom:0; z-index:20;
-    display:flex; justify-content:center; padding:26px 16px 12px;
-    background:linear-gradient(0deg, rgba(26,23,24,.98) 60%, rgba(26,23,24,0));
-  }
-  .sticky-cta .cta-btn{margin:0; width:100%; max-width:420px; justify-content:center;}
+/* whatsapp flutuante + barra mobile */
+.wa{position:fixed;right:22px;bottom:22px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.25);transform:scale(0);transition:transform .4s var(--ease)}
+.wa.show{transform:scale(1)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2.4s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.wa svg{width:30px;height:30px}
+.mbar{display:none}
 
-  /* ---------- Aviso do navegador do Instagram ---------- */
-  .ig-banner{
-    position:sticky; top:0; z-index:30;
-    display:flex; align-items:center; gap:10px;
-    background:var(--accent-soft); border-bottom:1px solid var(--accent-deep);
-    padding:10px 14px; margin-inline:-20px;
-  }
-  .ig-banner[hidden]{display:none;}
-  .ig-banner p{flex:1; font-size:12.5px; line-height:1.5;}
-  .ig-banner strong{color:var(--accent);}
-  .ig-banner button{flex:none; background:transparent; border:none; color:var(--text-muted); font-size:20px; line-height:1; padding:2px 4px; cursor:pointer;}
+/* lightbox */
+.zoom{position:fixed;inset:0;background:rgba(18,32,30,.9);z-index:70;display:none;align-items:center;justify-content:center;padding:24px}
+.zoom.on{display:flex}
+.zoom img{max-height:88vh;max-width:min(92vw,560px);border-radius:14px;background:#ECE8E0}
+.zoom button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:var(--cream);color:var(--g);font-size:22px;cursor:pointer}
 
-  /* ---------- Computador ---------- */
-  @media (min-width:1024px){
-    .wrap{max-width:1100px;}
-    .hero{display:grid; grid-template-columns:1.05fr 1fr; align-items:center; gap:40px; text-align:left; padding-block:20px 40px;}
-    .hero-figure{order:2; margin-inline:0; height:560px;}
-    .hero-mark{font-size:440px;}
-    .hero-copy h1{font-size:clamp(56px,5.6vw,76px); margin-block-start:0;}
-    .hero-copy > p{margin-inline:0; font-size:17px;}
-    .hero-copy .stat-row, .hero-copy .cta-wrap{justify-content:flex-start;}
-    .gallery{grid-template-columns:360px 1fr; max-width:820px; column-gap:32px; row-gap:14px; align-items:start; grid-template-rows:auto 1fr;}
-    .gallery .ba{grid-row:span 2;}
-    .ba-thumbs{display:grid; grid-template-columns:repeat(var(--cols,3),1fr); grid-auto-flow:dense; gap:10px; margin:0; padding:0; overflow:visible;}
-    .ba-thumb{height:auto; aspect-ratio:1;}
-    /* o JS amplia a primeira miniatura quando a conta não fecha, pra grade não deixar linha incompleta */
-    .ba-thumb.destaque{grid-column:span 2; grid-row:span 2;}
-    .ba-thumb.larga{grid-column:span 2; aspect-ratio:auto;}
-    .hero-name{text-align:center;}
-    .sticky-cta{display:none;}
-    footer{padding-block:36px 44px;}
-  }
+/* celular */
+@media(max-width:1080px){
+  .nav,.hdr .btn{display:none}
+  .burger{display:block}
+  .menu-open .nav{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);color:var(--g);padding:8px var(--pad) 24px;box-shadow:0 20px 30px rgba(0,0,0,.12)}
+  .menu-open .nav a{padding:16px 0;border-bottom:1px solid #E3E9E7;font-size:18px}
+  .menu-open .hdr{background:var(--paper);color:var(--g);height:68px}
+}
+@media(max-width:900px){
+  section{padding:56px 0}
+  /* Resultados: tudo numa tela só (título, comparador inteiro e miniaturas) */
+  #resultados{padding:28px 0 24px;min-height:calc(100svh - 68px);display:flex;align-items:center}
+  .res{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .res>div:first-child{display:contents}
+  .res .eb{order:1;margin-bottom:6px}
+  .res h2{order:2;font-size:28px}
+  .res .lead{display:none}
+  .res .ba{order:3;align-self:center;width:auto;margin-top:16px;height:calc(100svh - 68px - 76px - 290px);min-height:280px;max-height:620px}
+  .res .thumbs{order:4;margin-top:14px}
+  .res .hint{order:5;margin-top:8px}
+  .dp img{max-height:58svh}
+  .card{padding:20px}
+  .menu-open .nav{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);color:var(--g);padding:8px var(--pad) 24px;box-shadow:0 20px 30px rgba(0,0,0,.12)}
+  .menu-open .nav a{padding:16px 0;border-bottom:1px solid #E3E9E7;font-size:18px}
+  .menu-open .hdr{background:var(--paper);color:var(--g);height:68px}
+  .hero{padding-top:100px;min-height:auto}
+  .hero .wrap{grid-template-columns:1fr}
+  .fig{height:60vh;order:-1;margin-bottom:-10vh}
+  .fig .mk{height:120%;top:-14%}
+  .cue{display:none}
+  .cards,.grid6,.res,.about,.faq,footer .cols{grid-template-columns:1fr}
+  .thumbs{display:flex;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory;margin-right:calc(var(--pad)*-1)}
+  .thumbs button{flex:0 0 64px;scroll-snap-align:start}
 
-  @media (prefers-reduced-motion: reduce){
-    .hero-mark, .hero-photo, .hero-name, .hero-copy{animation:none;}
-    html{scroll-behavior:auto;}
-  }
+  .steps{grid-template-columns:1fr;gap:26px;padding-left:0}
+  .sline{top:34px;bottom:34px;left:33px;right:auto;width:3px;height:auto}
+  .sfill{transform-origin:top;transform:scaleY(var(--p,0))}
+  .st{display:grid;grid-template-columns:68px 1fr;column-gap:20px;align-items:start}
+  .st .dot{margin:0;grid-row:span 2}
+  .st h3{align-self:end;padding-top:12px}
+  .wa{display:none}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:39;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,245,239,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 -1px 0 rgba(40,75,72,.12);transform:translateY(110%);transition:transform .4s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar .btn{flex:1;justify-content:center;height:52px}
+  .about .ph{max-width:420px}
+}
+
+/* CELULAR: uma seção por tela (pedido da Bia) */
+@media(max-width:900px){
+  html{scroll-padding-top:68px}
+  .hdr.solid{background:rgba(247,245,239,.8)}
+  .hdr.solid.on-dark{background:rgba(27,53,50,.78)}
+  main>section{min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:center;padding:24px 0 96px}
+  main>section>.wrap{width:100%}
+  .hero{min-height:100svh!important;padding:84px 0 96px!important;justify-content:flex-end}
+  .fig{height:42svh;margin-bottom:-4svh}
+  .hero h1{font-size:clamp(38px,11vw,54px)}
+  .hero .lead{font-size:16px;margin-top:12px}
+  .hero .ctas{margin-top:20px}.hero .ctas .btn{height:50px;padding:0 22px}
+  .hero .who{display:none}
+  .strip{display:none}
+  h2{font-size:clamp(26px,7.4vw,34px)}
+  .eb{margin-bottom:8px}
+  .lead{font-size:16px;margin-top:10px}
+  /* listas de cards viram carrossel de arrastar pro lado */
+  .swipe{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px calc(var(--pad)*-1) 0;padding:6px var(--pad) 8px;scrollbar-width:none}
+  .swipe::-webkit-scrollbar{display:none}
+  .swipe>.card{flex:0 0 82%;scroll-snap-align:center;opacity:1!important;transform:none!important}
+  .swipe>.card:hover{transform:none}
+  .dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+  .dots i{width:8px;height:8px;border-radius:4px;background:#B9C9C5;transition:width .3s,background-color .3s}
+  .dots i.on{width:22px;background:var(--gold)}
+  /* método mais compacto */
+  #metodo .cards{gap:18px;margin-top:22px}
+  .big{font-size:44px}
+  .stat{padding-top:14px}.stat h3{margin-top:4px}.stat p{margin-top:4px;font-size:15px}
+  /* como funciona compacto */
+  .steps{gap:12px;margin-top:24px}
+  .st{grid-template-columns:52px 1fr;column-gap:16px}
+  .st .dot{width:52px;height:52px;font-size:20px;box-shadow:0 0 0 6px var(--paper)}
+  .sline{top:26px;bottom:26px;left:25px}
+  .st h3{padding-top:4px;font-size:18px}
+  .st p{margin-top:2px;font-size:14.5px}
+  /* sobre */
+  .about{gap:18px}
+  .about .ph{aspect-ratio:auto;height:34svh;max-width:none;border-radius:24px}
+  .about .lead{font-size:15.5px}
+  .chips{margin-top:14px;gap:8px}.chip{padding:6px 12px;font-size:13.5px}
+  /* depoimentos */
+  #depoimentos .car{margin-top:24px}
+  .dp img{max-height:52svh}
+  /* dúvidas */
+  .faq{gap:10px}
+  .faq .lead{display:none}
+  .faq summary{padding:16px 40px 16px 0;font-size:16px}
+  .faq .ans p{padding:0 0 16px;font-size:15px}
+  /* chamada final + rodapé */
+  .final .endmk{width:96px}
+  footer{padding-bottom:110px}
+}
+@media(max-width:900px) and (max-height:720px){
+  main>section{padding:16px 0 88px}
+  .fig{height:34svh}
+  .hero{padding:76px 0 40px!important}
+  .hero h1{font-size:36px}
+  .hero .lead{font-size:15px}
+  .big{font-size:34px}
+  #metodo .stat p{display:none}
+  #metodo .cards{gap:12px}
+  .about .ph{height:24svh}
+  .about .lead{font-size:14.5px;margin-top:6px}
+  .chip:nth-child(n+3){display:none}
+  .faq summary{padding:12px 36px 12px 0;font-size:15px}
+  .st p{display:none}
+  .steps{gap:14px}
+  .swipe-hint{display:none}
+}
+@media(min-width:901px){.dots,.swipe-hint{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
+<div class="prog" id="prog" aria-hidden="true"></div>
 
-<div class="ig-banner" id="ig-banner" hidden>
-  <p>Você está pelo navegador do Instagram. Se a mensagem do WhatsApp vier com uma linha estranha no final, toque em <strong>⋯</strong> no canto superior e escolha <strong>Abrir no navegador</strong> antes de clicar no botão.</p>
-  <button type="button" id="ig-banner-close" aria-label="Fechar aviso">&times;</button>
-</div>
-
-<header>
-  <img src="images/img_98689051.webp" alt="LM Consultoria">
+<header class="hdr" id="hdr">
+ <div class="wrap">
+  <a class="logo" href="#topo" aria-label="Medeiros, início">
+   <svg viewBox="36 22 128 152" aria-hidden="true"><defs><clipPath id="hL"><polygon points="0,30 77.4,30 104.7,170 0,170"/></clipPath><clipPath id="hR"><polygon points="77.4,30 200,30 200,170 104.7,170"/></clipPath></defs><polyline clip-path="url(#hL)" points="48,170 48,96 100,146 152,30 152,170" fill="none" stroke="currentColor" stroke-width="22" stroke-miterlimit="10"/><polyline clip-path="url(#hR)" points="48,170 48,96 100,146 152,30 152,170" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="22" stroke-miterlimit="10"/></svg>
+   <span class="lw"><b>Medeiros</b><i>treino &amp; nutrição</i></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Seções">
+   <a href="#metodo">Método</a>
+   <a href="#resultados">Resultados</a>
+   <a href="#como-funciona">Como funciona</a>
+   <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-gold wa-link" href="#" data-msg="Oi, Lucas! Vim pelo site e quero saber mais sobre a consultoria.">Quero começar</a>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+ </div>
 </header>
 
-<div class="wrap">
+<main id="topo">
 
-  <section class="hero">
-    <div class="hero-figure">
-      <span class="hero-mark" aria-hidden="true">LM</span>
-      <img class="hero-photo" src="images/lucas.webp" alt="Lucas Medeiros sorrindo na academia" width="745" height="980">
-      <p class="hero-name"><strong>Lucas Medeiros</strong>Treinador e Nutricionista</p>
-    </div>
+<!-- 1. HERO -->
+<section class="hero dark" aria-label="Início">
+ <div class="wrap">
+  <div>
+   <h1 aria-label="Resultado real não é sorte."><span class="w"><span style="--i:0">Resultado</span></span> <span class="w"><span style="--i:1">real</span></span><br><span class="w"><span style="--i:2">não</span></span> <span class="w"><span style="--i:3">é</span></span> <span class="w"><span style="--i:4"><em>sorte</em>.</span></span></h1>
+   <p class="lead">Consultoria online de treino e nutrição, com plano feito pra você e acompanhamento toda semana.</p>
+   <div class="ctas">
+    <a class="btn btn-gold wa-link" href="#" data-msg="Oi, Lucas! Vim pelo site e quero montar meu plano.">Quero meu plano <span class="arr">→</span></a>
+    <a class="btn btn-line" href="#resultados">Ver resultados</a>
+   </div>
+   <p class="who"><b>Lucas Medeiros</b> · Treinador e nutricionista</p>
+  </div>
+  <div class="fig" id="fig">
+   <img src="images/lucas.webp" alt="Lucas Medeiros sorrindo na academia" fetchpriority="high">
+   <svg class="mk" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="mL"><polygon points="0,30 77.4,30 104.7,170 0,170"/></clipPath><clipPath id="mR"><polygon points="77.4,30 200,30 200,170 104.7,170"/></clipPath></defs><polyline class="m1" clip-path="url(#mL)" pathLength="1" points="48,170 48,96 100,146 152,30 152,170"/><polyline class="m2" clip-path="url(#mR)" pathLength="1" points="48,170 48,96 100,146 152,30 152,170"/></svg>
+  </div>
+ </div>
+ <a class="cue" href="#pra-quem" aria-label="Rolar para a próxima seção"><i></i>role</a>
+</section>
 
-    <div class="hero-copy">
-      <h1>Resultado real<br>não é <em>sorte</em>.</h1>
-      <p>É acompanhamento semanal, ajuste constante no treino e no planejamento nutricional. Um plano feito pro seu corpo, não um pacote genérico que qualquer um recebe.</p>
+<!-- faixa -->
+<div class="strip" aria-hidden="true"><div class="tk" id="strip"></div></div>
 
-      <div class="stat-row">
-        <div class="stat"><div class="n" data-count="100">100%</div><div class="l">Acompanhamento&nbsp;semanal</div></div>
-        <div class="stat"><div class="n">0</div><div class="l">Treino&nbsp;engavetado</div></div>
-        <div class="stat"><div class="n">1:1</div><div class="l">Plano&nbsp;sob&nbsp;medida</div></div>
-      </div>
+<!-- 2. PRA QUEM É -->
+<section class="mint" id="pra-quem">
+ <div class="wrap">
+  <p class="eb rv">pra quem é</p>
+  <h2 class="rv" style="--d:1">Pra quem tem rotina cheia e já tentou sozinho</h2>
+  <div class="cards swipe">
+   <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div><h3>Começa e para</h3><p>Você já começou várias vezes, mas sem alguém olhando de perto a consistência some em poucas semanas.</p></div>
+   <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Pouco tempo</h3><p>Trabalho, família e compromissos. O plano precisa caber no seu dia, e não o contrário.</p></div>
+   <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Medo de gastar à toa</h3><p>Você quer saber o que vai receber e como vai ver o resultado antes de investir.</p></div>
+  </div>
+ </div>
+</section>
 
-      <div class="cta-wrap">
-        <a class="cta-btn" href="https://api.whatsapp.com/send?phone=5521982621723&text=Oi%2C%20Lucas%21%20Vim%20pelo%20seu%20Instagram.%20Como%20funciona%20o%20seu%20acompanhamento%20e%20o%20que%20preciso%20fazer%20pra%20come%C3%A7ar%3F" onclick="location.href=this.href; return false;">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.35c0-4.53 3.69-8.22 8.31-8.22 2.22 0 4.3.87 5.87 2.44a8.19 8.19 0 0 1 2.43 5.83c0 4.53-3.7 8.17-8.31 8.17Zm4.56-6.14c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.78.98-.14.17-.29.19-.53.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.9 2.42 1.02 2.58c.13.17 1.77 2.71 4.3 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.23-.17-.48-.3Z"/></svg>
-          Quero saber se faz sentido pro meu caso
-        </a>
-      </div>
-    </div>
-  </section>
+<!-- 3. MÉTODO -->
+<section class="dark" id="metodo">
+ <div class="wrap">
+  <p class="eb rv">o método</p>
+  <h2 class="rv" style="--d:1">Acompanhamento de verdade, toda semana</h2>
+  <div class="cards">
+   <div class="stat rv" style="--d:2"><div class="big" data-count="100" data-suf="%">0%</div><h3>acompanhamento semanal</h3><p>Toda semana tem retorno do Lucas e ajuste no plano quando precisa.</p></div>
+   <div class="stat rv" style="--d:3"><div class="big">0</div><h3>treino engavetado</h3><p>O plano é revisto conforme a sua evolução, não fica parado no app.</p></div>
+   <div class="stat rv" style="--d:4"><div class="big">1:1</div><h3>plano sob medida</h3><p>Feito para o seu objetivo, seus gostos e sua rotina. Nada de pacote genérico.</p></div>
+  </div>
+ </div>
+</section>
 
-  <section class="section">
-    <div class="section-head">
-      <h2>Veja quem já fez a virada</h2>
-      <p>Arraste a barra para comparar e toque nas fotos para ver outros alunos.</p>
-    </div>
+<!-- 4. RESULTADOS -->
+<section class="dark" id="resultados" style="background:var(--gd)">
+ <div class="wrap res">
+  <div>
+   <p class="eb rv">resultados</p>
+   <h2 class="rv" style="--d:1">Veja quem já fez a virada</h2>
+   <p class="lead rv" style="--d:2">Arraste a barra pra comparar. Toque numa foto pra ver outro aluno.</p>
+   <div class="thumbs rv" id="thumbs" style="--d:3" role="group" aria-label="Escolher aluno"></div>
+   <p class="hint rv" style="--d:4" id="hint"><i id="tbar"></i><span id="tcount">1 de 14</span></p>
+  </div>
+  <div class="ba rv" id="ba" style="--d:1">
+   <img id="b0" alt="">
+   <img id="b1" class="af" alt="">
+   <span class="ln"></span>
+   <button class="hd" id="bah" type="button" role="slider" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">↔</button>
+   <span class="lb l1">Antes</span><span class="lb l2">Depois</span>
+  </div>
+ </div>
+</section>
 
-    <div class="gallery" id="gallery">
-      <div class="ba" id="ba-main"><div class="ba-layer ba-before"><img src="images/r1_antes.jpg" alt="Antes: abdômen e quadríceps"></div><div class="ba-layer ba-after"><img src="images/r1_depois.jpg" alt="Depois: abdômen e quadríceps definidos"></div><span class="ba-label ba-label--before">Antes</span><span class="ba-label ba-label--after">Depois</span><button class="ba-handle" type="button" role="slider" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></button></div>
-      <div class="ba-thumbs" id="ba-thumbs" aria-label="Escolha um resultado">
-        <button class="ba-thumb" type="button" aria-pressed="true" aria-label="Resultado 1" data-i="1" data-before="Antes: abdômen e quadríceps" data-after="Depois: abdômen e quadríceps definidos"><img src="images/rt1.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 2" data-i="2" data-before="Antes: barriga sem definição" data-after="Depois: abdômen definido"><img src="images/rt2.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 3" data-i="3" data-before="Antes: gordura abdominal em perfil" data-after="Depois: redução de gordura abdominal em perfil"><img src="images/rt3.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 4" data-i="4" data-before="Antes: costas sem definição" data-after="Depois: costas definidas"><img src="images/rt4.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 5" data-i="5" data-before="Antes do acompanhamento, de frente" data-after="Depois: definição muscular em preparação"><img src="images/rt5.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 6" data-i="6" data-before="Antes: costas e glúteos" data-after="Depois: costas e glúteos definidos"><img src="images/rt6.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 7" data-i="7" data-before="Antes: tronco e abdômen" data-after="Depois: emagrecimento com tronco e abdômen definidos"><img src="images/rt7.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 8" data-i="8" data-before="Antes do emagrecimento" data-after="Depois: emagrecimento com ganho de definição"><img src="images/rt8.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 9" data-i="19" data-before="Antes do ganho de massa magra" data-after="Depois: ganho de definição e massa magra"><img src="images/rt19.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 10" data-i="10" data-before="Antes: abdômen sem definição" data-after="Depois: abdômen definido e ganho de massa"><img src="images/rt10.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 11" data-i="11" data-before="Antes do ganho de massa magra" data-after="Depois: ganho de massa magra nas pernas e no tronco"><img src="images/rt11.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 12" data-i="18" data-before="Antes: costas e glúteos" data-after="Depois: glúteos e pernas mais definidos"><img src="images/rt18.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 13" data-i="13" data-before="Antes: tronco e pernas, de frente" data-after="Depois: ganho de massa muscular e abdômen definido"><img src="images/rt13.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 14" data-i="14" data-before="Antes: abdômen e pernas, de frente" data-after="Depois: cintura mais fina e pernas definidas"><img src="images/rt14.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 15" data-i="20" data-before="Antes: tronco e pernas, de frente" data-after="Depois: ganho de massa muscular e abdômen definido"><img src="images/rt20.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 16" data-i="16" data-before="Antes: abdômen e tronco, de frente" data-after="Depois: abdômen definido e cintura mais fina"><img src="images/rt16.jpg" alt="" loading="lazy"></button>
-        <button class="ba-thumb" type="button" aria-pressed="false" aria-label="Resultado 17" data-i="17" data-before="Antes: costas e glúteos" data-after="Depois: costas e cintura mais definidas"><img src="images/rt17.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-  </section>
+<!-- 5. COMO FUNCIONA -->
+<section id="como-funciona">
+ <div class="wrap">
+  <p class="eb rv">como funciona</p>
+  <h2 class="rv" style="--d:1">Do primeiro contato ao acompanhamento</h2>
+  <div class="steps" id="steps"><span class="sline" aria-hidden="true"><span class="sfill" id="sfill"></span></span>
+   <div class="st"><div class="dot">1</div><h3>Acesso ao app</h3><p>Login do Prime Coach enviado por e-mail.</p></div>
+   <div class="st"><div class="dot">2</div><h3>Anamnese e fotos</h3><p>Seu histórico e fotos de frente, lado e costas.</p></div>
+   <div class="st"><div class="dot">3</div><h3>Seu plano</h3><p>Treino e/ou alimentação sob medida.</p></div>
+   <div class="st"><div class="dot">4</div><h3>Reunião de alinhamento</h3><p>Conversa por Google Meet antes de começar.</p></div>
+   <div class="st"><div class="dot">5</div><h3>Acompanhamento</h3><p>Mensagem semanal e WhatsApp todos os dias.</p></div>
+  </div>
+ </div>
+</section>
 
-  <section class="section">
-    <div class="section-head">
-      <h2>Como funciona o acompanhamento</h2>
-    </div>
+<!-- 6. O QUE VOCÊ RECEBE -->
+<section class="mint" id="recebe">
+ <div class="wrap">
+  <p class="eb rv">o que você recebe</p>
+  <h2 class="rv" style="--d:1">Tudo que entra no acompanhamento</h2>
+  <div class="grid6 swipe">
+   <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div><h3>App Prime Coach</h3><p>Treinos com vídeos explicativos de cada exercício.</p></div>
+   <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6M9 7h3"/></svg></div><h3>Plano individual</h3><p>Treino e/ou alimentação pensados para você.</p></div>
+   <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3"/></svg></div><h3>Reunião inicial</h3><p>Alinhamento por Google Meet antes de começar.</p></div>
+   <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><h3>Retorno semanal</h3><p>Mensagem do Lucas e ajustes quando precisa.</p></div>
+   <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></div><h3>WhatsApp diário</h3><p>Dúvidas respondidas no dia a dia.</p></div>
+   <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6l1.5-2.5h4L15.5 6"/></svg></div><h3>Avaliação por fotos</h3><p>A cada 2 ou 3 semanas, para medir a evolução.</p></div>
+  </div>
+ </div>
+</section>
 
-    <div class="steps-wrap" id="steps">
-      <span class="steps-line" aria-hidden="true"><span class="steps-fill"></span><span class="steps-spark"></span></span>
-      <ol class="steps">
-        <li class="step">
-          <span class="step-n">1</span>
-          <div class="step-body"><h3>Acesso ao app</h3><p>Você recebe por e-mail o login do Prime Coach, onde roda toda a consultoria.</p></div>
-        </li>
-        <li class="step">
-          <span class="step-n">2</span>
-          <div class="step-body"><h3>Anamnese e fotos</h3><p>No app, você conta seu histórico e envia fotos de frente, lado e costas.</p></div>
-        </li>
-        <li class="step">
-          <span class="step-n">3</span>
-          <div class="step-body"><h3>Seu plano</h3><p>Eu monto treino e planejamento nutricional pro seu caso, nada de pacote pronto.</p></div>
-        </li>
-        <li class="step">
-          <span class="step-n">4</span>
-          <div class="step-body"><h3>Reunião de alinhamento</h3><p>A gente conversa e acerta tudo antes de começar.</p></div>
-        </li>
-        <li class="step">
-          <span class="step-n">5</span>
-          <div class="step-body"><h3>Acompanhamento</h3><p>Mensagem toda semana e WhatsApp aberto todos os dias pra qualquer dúvida.</p></div>
-        </li>
-      </ol>
-    </div>
-  </section>
+<!-- 8. DEPOIMENTOS -->
+<section class="mint" id="depoimentos">
+ <div class="wrap">
+  <p class="eb rv">depoimentos</p>
+  <h2 class="rv" style="--d:1">O que dizem os alunos</h2>
+ </div>
+ <div class="car rv" id="car" style="--d:2"><div class="track" id="track"></div></div>
+</section>
 
-  <section class="section">
-    <div class="section-head">
-      <h2>O que dizem meus alunos</h2>
-    </div>
+<!-- 11. DÚVIDAS -->
+<section class="mint" id="duvidas">
+ <div class="wrap faq">
+  <div>
+   <p class="eb rv">dúvidas</p>
+   <h2 class="rv" style="--d:1">Perguntas frequentes</h2>
+   <p class="lead rv" style="--d:2">Não achou o que procurava? Chama no WhatsApp que a gente responde.</p>
+  </div>
+  <div class="rv" style="--d:2" id="faq">
+   <details><summary>Como funciona a consultoria online?</summary><div class="ans"><p>Você recebe acesso ao app Prime Coach, preenche a anamnese e envia suas fotos. O Lucas monta o seu plano, vocês fazem uma reunião de alinhamento por Google Meet e, a partir daí, o acompanhamento é semanal, com WhatsApp no dia a dia.</p></div></details>
+   <details><summary>Qual a diferença entre os planos?</summary><div class="ans"><p>O Treino cuida do seu treino no app, com vídeos de cada exercício. O Nutricional cuida da sua alimentação. O Treino + Nutricional junta os dois, com ajustes nos dois toda semana.</p></div></details>
+   <details><summary>De quanto em quanto tempo o plano é ajustado?</summary><div class="ans"><p>Toda semana tem retorno do Lucas, e a avaliação por fotos acontece a cada 2 ou 3 semanas. O plano muda sempre que a sua evolução pedir.</p></div></details>
+   <details><summary>Como falo com o Lucas no dia a dia?</summary><div class="ans"><p>Pelo WhatsApp, todos os dias, para tirar dúvidas sobre treino e alimentação.</p></div></details>
+  </div>
+ </div>
+</section>
 
-    <div class="t-stack" id="t-stack" aria-label="Depoimentos de alunos" aria-roledescription="carrossel">
-      <div class="testimonial-card">
-        <img src="images/img_3b8ea25a.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">2 meses de acompanhamento</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/img_944bb3ea.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Evolução de carga</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/img_15e192aa.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Consciência muscular</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/img_914d0a69.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Já tinha feito consultoria antes</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_atendimento.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Atendimento e treino</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_evolucao.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Evolução mês a mês</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_supino.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Recorde no supino</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_disposicao.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Mais disposição</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_energia.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Mais energia nos treinos</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_surreal.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Trabalho surreal</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_amigo.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Acompanhamento de perto</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_maturidade.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Maturidade muscular</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_nutri.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Presença no dia a dia</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_satisfeita.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Dieta com praticidade</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_rapido.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Mudança rápida</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_primeiro_mes.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Primeiro mês</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_dieta.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Dieta possível</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_periodizacao.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Planejamento detalhado</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_joelho.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Treino sem dor no joelho</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_execucao.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Correção de execução</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_quadriceps.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Evolução do quadríceps</span>
-      </div>
-      <div class="testimonial-card">
-        <img src="images/dep_carga.jpg" alt="Print de conversa no WhatsApp com depoimento de aluno">
-        <span class="testimonial-tag">Mais carga nos treinos</span>
-      </div>
-    </div>
-    <div class="t-nav">
-      <button type="button" id="t-prev" aria-label="Depoimento anterior">&#8249;</button>
-      <button type="button" id="t-next" aria-label="Próximo depoimento">&#8250;</button>
-    </div>
-  </section>
+<!-- 12. CTA FINAL -->
+<section class="dark final" id="final">
+ <div class="wrap">
+  <svg class="endmk mk" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="eL"><polygon points="0,30 77.4,30 104.7,170 0,170"/></clipPath><clipPath id="eR"><polygon points="77.4,30 200,30 200,170 104.7,170"/></clipPath></defs><polyline class="m1" clip-path="url(#eL)" pathLength="1" points="48,170 48,96 100,146 152,30 152,170"/><polyline class="m2" clip-path="url(#eR)" pathLength="1" points="48,170 48,96 100,146 152,30 152,170"/></svg>
+  <h2 class="rv">Seu resultado começa agora.</h2>
+  <p class="lead rv" style="--d:1">Conta pra gente o seu objetivo. O Lucas te responde e monta o plano com você.</p>
+  <a class="btn btn-gold rv wa-link" style="--d:2" href="#" data-msg="Oi, Lucas! Vim pelo site e quero começar meu acompanhamento.">Falar com o Lucas no WhatsApp <span class="arr">→</span></a>
+ </div>
+</section>
+</main>
 
-  <section class="section">
-    <div class="section-head">
-      <h2>Perguntas frequentes</h2>
-    </div>
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div>
+    <a class="flogo" href="#topo" aria-label="Medeiros Company, voltar ao início"><svg viewBox="36 22 128 152" aria-hidden="true"><defs><clipPath id="fL"><polygon points="0,30 77.4,30 104.7,170 0,170"/></clipPath><clipPath id="fR"><polygon points="77.4,30 200,30 200,170 104.7,170"/></clipPath></defs><polyline clip-path="url(#fL)" points="48,170 48,96 100,146 152,30 152,170" stroke="#F4F1EA"/><polyline clip-path="url(#fR)" points="48,170 48,96 100,146 152,30 152,170" stroke="#A9B8B4"/></svg><span><b>Medeiros</b><i>company</i></span></a>
+    <p style="max-width:28em">Consultoria online de treino e nutrição com plano sob medida e acompanhamento toda semana.</p>
+   </div>
+   <div><h4>Navegar</h4><a href="#metodo">Método</a><a href="#resultados">Resultados</a><a href="#duvidas">Dúvidas</a></div>
+   <div><h4>Contato</h4><a class="wa-link cl" href="#" data-msg="Oi, Lucas! Vim pelo site."><svg class="ci" viewBox="0 0 32 32" fill="currentColor" aria-label="WhatsApp" role="img"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5-.3-.2-.6-.3z"/></svg><span>(21) 98262-1723</span></a><a href="https://www.instagram.com/lucasmedeiros.trn/" target="_blank" rel="noopener" class="cl"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-label="Instagram" role="img"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@lucasmedeiros.trn</span></a></div>
+  </div>
+  <div class="legal">
+   <span>LUCAS MEDEIROS DA SILVA CONSULTORIA FITNESS LTDA · CNPJ 60.275.099/0001-66</span>
+   <span>© 2024 Medeiros Company · Lucas Medeiros, CREF 061690</span>
+  </div>
+ </div>
+</footer>
 
-    <div class="faq">
-      <div class="faq-item">
-        <button class="faq-item__q" type="button" aria-expanded="false">
-          <span>Como vou receber meu treino e o planejamento nutricional?</span>
-          <span class="faq-item__icon" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-item__a">Pelo aplicativo Prime Coach. Assim que fecha o plano, você recebe login e senha por e-mail, com seus treinos, vídeos explicativos e o acompanhamento nutricional.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-item__q" type="button" aria-expanded="false">
-          <span>Preciso ir até você presencialmente?</span>
-          <span class="faq-item__icon" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-item__a">Não, é tudo online. Você preenche a anamnese no app, eu monto o seu plano e a gente marca uma reunião pra alinhar tudo antes de começar.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-item__q" type="button" aria-expanded="false">
-          <span>Tiro dúvidas durante o acompanhamento?</span>
-          <span class="faq-item__icon" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-item__a">Sim. Mando mensagem toda semana, mas meu WhatsApp fica disponível todos os dias. Qualquer dúvida no meio do caminho é só chamar.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-item__q" type="button" aria-expanded="false">
-          <span>Como funciona a avaliação da evolução?</span>
-          <span class="faq-item__icon" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-item__a">As fotos da anamnese são o ponto de partida do seu plano. Depois é o retorno semanal por WhatsApp que vai ajustando o treino e o planejamento nutricional ao longo do caminho.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-item__q" type="button" aria-expanded="false">
-          <span>Como contrato?</span>
-          <span class="faq-item__icon" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-item__a">É simples: chama no WhatsApp, a gente conversa sobre o seu objetivo e fecha o plano que faz mais sentido pra você.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="offer">
-      <h2>Seu resultado começa com uma conversa</h2>
-      <p>Sem treino pronto, sem plano nutricional de gaveta. Você me conta seu histórico e sua rotina, eu monto um plano que cabe na sua vida, e a gente ajusta juntos toda semana até o resultado aparecer de verdade.</p>
-      <div class="cta-wrap">
-        <a class="cta-btn" href="https://api.whatsapp.com/send?phone=5521982621723&text=Oi%2C%20Lucas%21%20Vim%20pelo%20seu%20Instagram.%20Como%20funciona%20o%20seu%20acompanhamento%20e%20o%20que%20preciso%20fazer%20pra%20come%C3%A7ar%3F" onclick="location.href=this.href; return false;">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.35c0-4.53 3.69-8.22 8.31-8.22 2.22 0 4.3.87 5.87 2.44a8.19 8.19 0 0 1 2.43 5.83c0 4.53-3.7 8.17-8.31 8.17Zm4.56-6.14c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.78.98-.14.17-.29.19-.53.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.9 2.42 1.02 2.58c.13.17 1.77 2.71 4.3 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.23-.17-.48-.3Z"/></svg>
-          Falar com o Lucas no WhatsApp
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <a class="handle" href="https://instagram.com/lucasmedeiros.trn" target="_blank" rel="noopener">@lucasmedeiros.trn</a>
-    <p style="margin-top:6px">LM Consultoria - Emagrecimento &amp; Hipertrofia</p>
-  </footer>
-
-</div>
-
-<div class="sticky-cta">
-  <a class="cta-btn" href="https://api.whatsapp.com/send?phone=5521982621723&text=Oi%2C%20Lucas%21%20Vim%20pelo%20seu%20Instagram.%20Como%20funciona%20o%20seu%20acompanhamento%20e%20o%20que%20preciso%20fazer%20pra%20come%C3%A7ar%3F" onclick="location.href=this.href; return false;">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.35c0-4.53 3.69-8.22 8.31-8.22 2.22 0 4.3.87 5.87 2.44a8.19 8.19 0 0 1 2.43 5.83c0 4.53-3.7 8.17-8.31 8.17Zm4.56-6.14c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.78.98-.14.17-.29.19-.53.06-.25-.13-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.9 2.42 1.02 2.58c.13.17 1.77 2.71 4.3 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.23-.17-.48-.3Z"/></svg>
-    Falar com o Lucas
-  </a>
-</div>
+<a class="wa wa-link" id="wa" href="#" data-msg="Oi, Lucas! Vim pelo site e quero saber mais." aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5-.3-.2-.6-.3z"/></svg></a>
+<div class="mbar" id="mbar"><a class="btn btn-gold wa-link" href="#" data-msg="Oi, Lucas! Vim pelo site e quero montar meu plano.">Quero meu plano</a></div>
+<div class="zoom" id="lb" role="dialog" aria-modal="true" aria-label="Depoimento ampliado"><img id="lbimg" alt=""><button type="button" id="lbx" aria-label="Fechar">✕</button></div>
 
 <script>
-var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+{
+const IMG = 'images/';
+const WA = '5521982621723';
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Aviso para quem abre pelo navegador do Instagram
-(function(){
-  if (/Instagram|FBAN|FBAV/i.test(navigator.userAgent || '')) {
-    var banner = document.getElementById('ig-banner');
-    banner.hidden = false;
-    document.getElementById('ig-banner-close').addEventListener('click', function(){ banner.hidden = true; });
+// Conteúdo (o mesmo da apresentação de vendas)
+const RES = [[1,'abdômen e quadríceps definidos'],[2,'abdômen definido'],[3,'redução de gordura abdominal em perfil'],[4,'costas definidas'],[5,'definição muscular'],[6,'costas e glúteos definidos'],[7,'emagrecimento com tronco e abdômen definidos'],[8,'emagrecimento com ganho de definição'],[19,'ganho de definição e massa magra'],[10,'abdômen definido e ganho de massa'],['tai','cintura mais fina e corpo mais definido'],[13,'ganho de massa muscular e abdômen definido'],[16,'abdômen definido e cintura mais fina'],[17,'costas e cintura mais definidas']];
+const DEP = [['img_3b8ea25a','2 meses de acompanhamento'],['img_944bb3ea','Evolução de carga'],['img_15e192aa','Consciência muscular'],['img_914d0a69','Já tinha feito consultoria antes'],['dep_atendimento','Atendimento e treino'],['dep_evolucao','Evolução mês a mês'],['dep_supino','Recorde no supino'],['dep_disposicao','Mais disposição'],['dep_energia','Mais energia nos treinos'],['dep_surreal','Trabalho surreal'],['dep_amigo','Acompanhamento de perto'],['dep_maturidade','Maturidade muscular'],['dep_nutri','Presença no dia a dia'],['dep_satisfeita','Dieta com praticidade'],['dep_rapido','Mudança rápida'],['dep_primeiro_mes','Primeiro mês'],['dep_dieta','Dieta possível'],['dep_periodizacao','Planejamento detalhado'],['dep_joelho','Treino sem dor no joelho'],['dep_execucao','Correção de execução'],['dep_quadriceps','Evolução do quadríceps'],['dep_carga','Mais carga nos treinos']];
+const STRIP = ['Treino sob medida', 'Nutrição sob medida', 'Retorno toda semana', 'WhatsApp todos os dias', 'App Prime Coach', 'Avaliação por fotos', '100% online'];
+const waUrl = msg => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+
+for (const im of document.querySelectorAll('img[data-src]')) im.src = IMG + im.dataset.src;
+const setWa = root => root.querySelectorAll('.wa-link').forEach(a => { a.href = waUrl(a.dataset.msg); a.target = '_blank'; a.rel = 'noopener'; });
+setWa(document);
+
+// Faixa
+document.getElementById('strip').innerHTML = [...STRIP, ...STRIP].map(t => `<span>${t}</span>`).join('');
+
+// Topo: cabeçalho sólido, barra de progresso, link ativo, botões flutuantes
+const hdr = document.getElementById('hdr'), prog = document.getElementById('prog'), wa = document.getElementById('wa'), mbar = document.getElementById('mbar');
+const navLinks = [...document.querySelectorAll('.nav a')];
+const secs = navLinks.map(a => document.querySelector(a.getAttribute('href')));
+const fig = document.getElementById('fig');
+function onScroll() {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  hdr.classList.toggle('solid', y > 40);
+  const py = innerWidth <= 900 ? 74 : 34;
+  const zone = [...document.querySelectorAll('main>section, footer, .strip')].find(z => { const r = z.getBoundingClientRect(); return r.top <= py && r.bottom > py; });
+  hdr.classList.toggle('on-dark', !!zone && (zone.classList.contains('dark') || zone.tagName === 'FOOTER'));
+  prog.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  const past = y > innerHeight * .7;
+  wa.classList.toggle('show', past);
+  const nearEnd = y > h - 500;
+  mbar.classList.toggle('show', past && !nearEnd);
+  let act = -1;
+  secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < innerHeight * .4) act = i; });
+  navLinks.forEach((a, i) => a.classList.toggle('act', i === act));
+  if (!reduce && y < innerHeight) fig.style.transform = `translateY(${y * .12}px)`;
+  stepsProgress();
+}
+addEventListener('scroll', onScroll, {passive: true});
+
+// Menu do celular
+const burger = document.getElementById('burger');
+burger.onclick = () => { const o = document.body.classList.toggle('menu-open'); burger.setAttribute('aria-expanded', o); };
+document.getElementById('nav').addEventListener('click', e => { if (e.target.closest('a')) { document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded', false); } });
+
+// Revelar ao rolar + contadores + M do final
+function countUp(el) {
+  const end = +el.dataset.count, suf = el.dataset.suf || '';
+  if (reduce) { el.textContent = end + suf; return; }
+  let t0 = null;
+  const step = ts => { if (!t0) t0 = ts; const p = Math.min((ts - t0) / 1200, 1); el.textContent = Math.round((1 - (1 - p) ** 3) * end) + suf; if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(countUp);
+  io.unobserve(e.target);
+}), {threshold: .15, rootMargin: '0px 0px -8% 0px'});
+document.querySelectorAll('.rv, .stat, #final').forEach(el => io.observe(el));
+
+// Como funciona: a linha dourada acompanha a rolagem
+const steps = document.getElementById('steps'), sfill = document.getElementById('sfill'), stEls = [...steps.querySelectorAll('.st')];
+function lightSteps(p) { sfill.style.setProperty('--p', p); stEls.forEach((s, i) => s.classList.toggle('lit', p > 0 && p >= i / (stEls.length - 1) - .001)); }
+function stepsProgress() {
+  if (innerWidth <= 900) {
+    // celular: cada etapa acende quando passa da metade da tela
+    const dots = stEls.map(e => { const r = e.querySelector('.dot').getBoundingClientRect(); return r.top + r.height / 2; });
+    const line = innerHeight * .42, first = dots[0], last = dots[dots.length - 1];
+    lightSteps(line < first ? 0 : Math.min(1, (line - first) / (last - first)));
+    return;
   }
-})();
+  const r = steps.getBoundingClientRect();
+  const vertical = innerWidth <= 900;
+  const start = innerHeight * (vertical ? .75 : .8), span = vertical ? r.height : innerHeight * .45;
+  const p = Math.max(0, Math.min(1, (start - r.top) / span));
+  sfill.style.setProperty('--p', p);
+  stEls.forEach((s, i) => s.classList.toggle('lit', p >= i / (stEls.length - 1) - .001 && p > 0));
+}
 
-// Profundidade no topo: o "LM" desce mais devagar que o Lucas ao rolar
-(function(){
-  if (reduceMotion) return;
-  var fig = document.querySelector('.hero-figure'), ticking = false;
-  function update(){
-    var y = Math.min(window.scrollY, 600);
-    fig.style.setProperty('--mark-y', (y * 0.35) + 'px');
-    fig.style.setProperty('--photo-y', (y * 0.12) + 'px');
-    ticking = false;
+
+// Celular: carrosséis com bolinhas
+document.querySelectorAll('.swipe').forEach(sw => {
+  const n = sw.children.length;
+  const dots = document.createElement('div'); dots.className = 'dots'; dots.setAttribute('aria-hidden', 'true');
+  dots.innerHTML = '<i class="on"></i>' + '<i></i>'.repeat(n - 1);
+  sw.after(dots);
+  sw.addEventListener('scroll', () => {
+    const w = sw.children[0].getBoundingClientRect().width + 12;
+    const k = Math.round(sw.scrollLeft / w);
+    dots.querySelectorAll('i').forEach((d, j) => d.classList.toggle('on', j === k));
+  }, {passive: true});
+  // passa sozinho a cada 3,5 s quando está na tela; pausa 8 s se a pessoa tocar
+  let vis = false, pauseUntil = 0;
+  new IntersectionObserver(es => { vis = es[0].isIntersecting; }, {threshold: .6}).observe(sw);
+  const pause = () => { pauseUntil = Date.now() + 8000; };
+  sw.addEventListener('touchstart', pause, {passive: true});
+  sw.addEventListener('pointerdown', pause);
+  setInterval(() => {
+    if (!vis || reduce || innerWidth > 900 || Date.now() < pauseUntil) return;
+    const w = sw.children[0].getBoundingClientRect().width + 12;
+    const k = Math.round(sw.scrollLeft / w);
+    const next = k + 1 >= n ? 0 : k + 1;
+    sw.scrollTo({left: next * w, behavior: 'smooth'});
+  }, 3500);
+});
+
+// Antes e depois: barra varre sozinha e passa pro próximo aluno
+const ba = document.getElementById('ba'), bah = document.getElementById('bah'), b0 = document.getElementById('b0'), b1 = document.getElementById('b1'), thumbs = document.getElementById('thumbs');
+const tbar = document.getElementById('tbar'), tcount = document.getElementById('tcount');
+const srcs = n => ({a: IMG + 'r' + n + '_antes.jpg', b: IMG + 'r' + n + '_depois.jpg', t: IMG + 'rt' + n + '.jpg'});
+function setPos(p) { p = Math.max(0, Math.min(100, p)); ba.style.setProperty('--pos', p + '%'); bah.setAttribute('aria-valuenow', Math.round(p)); }
+let curK = 0;
+function pick(k) {
+  curK = k;
+  const [n, txt] = RES[k], S = srcs(n);
+  b0.src = S.a; b0.alt = 'Antes'; b1.src = S.b; b1.alt = 'Depois: ' + txt;
+  thumbs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', j === k));
+  tcount.textContent = (k + 1) + ' de ' + RES.length;
+  setPos(50);
+}
+function swapTo(k) {
+  if (reduce) return pick(k);
+  b0.style.opacity = b1.style.opacity = 0;
+  setTimeout(() => { pick(k); b0.style.opacity = b1.style.opacity = 1; }, 300);
+}
+thumbs.innerHTML = RES.map((r, k) => `<button type="button" aria-label="Aluno ${k + 1}: ${r[1]}" aria-pressed="false" data-k="${k}"><img src="${srcs(r[0]).t}" alt="" loading="lazy"></button>`).join('');
+thumbs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { holdAuto(); swapTo(+b.dataset.k); } });
+let drag = false;
+const fromEv = e => { const r = ba.getBoundingClientRect(); setPos((e.clientX - r.left) / r.width * 100); };
+ba.addEventListener('pointerdown', e => { holdAuto(); drag = true; ba.setPointerCapture(e.pointerId); fromEv(e); });
+ba.addEventListener('pointermove', e => { if (drag) fromEv(e); });
+ba.addEventListener('pointerup', () => { drag = false; });
+ba.addEventListener('pointercancel', () => { drag = false; });
+bah.addEventListener('keydown', e => { const v = +bah.getAttribute('aria-valuenow'); if (e.key === 'ArrowLeft') { holdAuto(); setPos(v - 5); e.preventDefault(); } if (e.key === 'ArrowRight') { holdAuto(); setPos(v + 5); e.preventDefault(); } });
+pick(0);
+const SWEEP = 3800, KEYS = [[0, 50], [.3, 94], [.75, 6], [1, 50]];
+const ease = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+function sweepPos(t) { for (let j = 1; j < KEYS.length; j++) if (t <= KEYS[j][0]) { const [a, pa] = KEYS[j - 1], [b, pb] = KEYS[j]; return pa + (pb - pa) * ease((t - a) / (b - a)); } return 50; }
+let visible = false, hold = 0, t0 = null;
+function holdAuto() { hold = performance.now() + 7000; t0 = null; tbar.style.setProperty('--t', 0); }
+function loop(ts) {
+  if (visible && !reduce && ts > hold && !drag) {
+    if (t0 === null) t0 = ts;
+    const t = (ts - t0) / SWEEP;
+    if (t >= 1) { t0 = null; swapTo((curK + 1) % RES.length); }
+    else { setPos(sweepPos(t)); tbar.style.setProperty('--t', t); }
   }
-  window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive:true });
-})();
+  requestAnimationFrame(loop);
+}
+new IntersectionObserver(es => { visible = es[0].isIntersecting; t0 = null; }, {threshold: .4}).observe(ba);
+requestAnimationFrame(loop);
 
-// Entrada do topo: começa quando a foto do Lucas carrega (ou em no máximo 2,5 s, para nunca travar)
-(function(){
-  var photo = document.querySelector('.hero-photo'), started = false;
-  function go(){
-    if (started) return; started = true;
-    document.documentElement.classList.remove('hero-wait');
-    startCounter();
-  }
-  if (photo.complete) go();
-  else { photo.addEventListener('load', go); photo.addEventListener('error', go); setTimeout(go, 2500); }
+// Depoimentos: looping contínuo, clique amplia
+const track = document.getElementById('track');
+const dpHtml = DEP.map(([f, t]) => `<button type="button" class="dp" data-f="${f}"><img src="${IMG + f}.jpg" alt="Print de depoimento: ${t}" loading="lazy"><span>${t}</span></button>`).join('');
+track.innerHTML = dpHtml + dpHtml.replace(/<button /g, '<button tabindex="-1" aria-hidden="true" ');
+const lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg'), lbx = document.getElementById('lbx');
+let lastFocus = null;
+track.addEventListener('click', e => { const b = e.target.closest('.dp'); if (!b) return; lastFocus = b; const im = b.querySelector('img'); lbimg.src = im.src; lbimg.alt = im.alt; lb.classList.add('on'); lbx.focus(); });
+const closeLb = () => { lb.classList.remove('on'); if (lastFocus) lastFocus.focus(); };
+lbx.onclick = closeLb; lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('on')) closeLb(); });
 
-  // Contador do "100%", junto com a entrada do texto
-  function startCounter(){
-    if (reduceMotion) return;
-    var el = document.querySelector('[data-count]'), end = +el.dataset.count, start = null;
-    function step(ts){
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / 1100, 1);
-      el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * end) + '%';
-      if (p < 1) requestAnimationFrame(step);
+addEventListener('resize', onScroll);
+
+// Dúvidas: abre uma por vez, com animação de altura
+const faq = document.getElementById('faq');
+faq.querySelectorAll('details').forEach(d => {
+  const sum = d.querySelector('summary'), ans = d.querySelector('.ans');
+  sum.addEventListener('click', e => {
+    e.preventDefault();
+    if (d.open) {
+      if (reduce) { d.open = false; return; }
+      ans.animate([{height: ans.scrollHeight + 'px'}, {height: '0px'}], {duration: 300, easing: 'ease'}).onfinish = () => { d.open = false; };
+    } else {
+      faq.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
+      d.open = true;
+      if (!reduce) ans.animate([{height: '0px'}, {height: ans.scrollHeight + 'px'}], {duration: 350, easing: 'ease'});
     }
-    setTimeout(function(){ requestAnimationFrame(step); }, 1000);
-  }
-})();
-
-// Antes e depois: palco com slider + miniaturas para trocar de aluno
-(function(){
-  var ba = document.getElementById('ba-main'), handle = ba.querySelector('.ba-handle'),
-      imgs = ba.querySelectorAll('.ba-layer img'), thumbs = document.querySelectorAll('.ba-thumb'),
-      dragging = false, hintRaf = null;
-  function set(p){
-    p = Math.max(0, Math.min(100, p));
-    ba.style.setProperty('--pos', p + '%');
-    handle.setAttribute('aria-valuenow', Math.round(p));
-    handle.setAttribute('aria-valuetext', Math.round(100 - p) + '% depois');
-  }
-  function stopHint(){ if (hintRaf) cancelAnimationFrame(hintRaf); hintRaf = null; }
-  function fromEvent(e){ var r = ba.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); }
-  ba.addEventListener('pointerdown', function(e){ stopHint(); dragging = true; ba.setPointerCapture(e.pointerId); fromEvent(e); });
-  ba.addEventListener('pointermove', function(e){ if (dragging) fromEvent(e); });
-  ba.addEventListener('pointerup', function(){ dragging = false; });
-  ba.addEventListener('pointercancel', function(){ dragging = false; });
-  handle.addEventListener('keydown', function(e){
-    var now = +handle.getAttribute('aria-valuenow');
-    if (e.key === 'ArrowLeft') { stopHint(); set(now - 5); e.preventDefault(); }
-    if (e.key === 'ArrowRight') { stopHint(); set(now + 5); e.preventDefault(); }
-  });
-
-  // Vai e volta da barra, mostrando que dá para arrastar
-  function hint(){
-    if (reduceMotion) return;
-    stopHint();
-    var keys = [[0,50],[700,85],[1500,18],[2200,50]], t0 = null;
-    function frame(ts){
-      if (!t0) t0 = ts;
-      var t = ts - t0, i = 1;
-      while (i < keys.length - 1 && t > keys[i][0]) i++;
-      var a = keys[i-1], b = keys[i], p = Math.min(Math.max((t - a[0]) / (b[0] - a[0]), 0), 1);
-      var e = p < .5 ? 2*p*p : 1 - Math.pow(-2*p + 2, 2) / 2;
-      set(a[1] + (b[1] - a[1]) * e);
-      hintRaf = t < keys[keys.length-1][0] ? requestAnimationFrame(frame) : null;
-    }
-    hintRaf = requestAnimationFrame(frame);
-  }
-
-  // Grade sem linha incompleta: escolhe 3 ou 4 colunas e, se preciso, amplia a primeira miniatura
-  (function(){
-    var n = thumbs.length, cols = [3, 4], extras = [[0, ''], [3, 'destaque'], [1, 'larga']];
-    for (var e = 0; e < extras.length; e++) for (var c = 0; c < cols.length; c++) {
-      if ((n + extras[e][0]) % cols[c]) continue;
-      document.getElementById('ba-thumbs').style.setProperty('--cols', cols[c]);
-      if (extras[e][1]) thumbs[0].classList.add(extras[e][1]);
-      return;
-    }
-  })();
-
-  thumbs.forEach(function(btn){
-    btn.addEventListener('click', function(){
-      if (btn.getAttribute('aria-pressed') === 'true') return;
-      thumbs.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-      stopHint(); set(50);
-      ba.classList.add('swapping');
-      var base = 'images/r' + btn.dataset.i, pre = new Image(), pre2 = new Image(), left = 2;
-      pre.onload = pre.onerror = pre2.onload = pre2.onerror = function(){
-        if (--left) return;
-        imgs[0].src = base + '_antes.jpg'; imgs[1].src = base + '_depois.jpg';
-        imgs[0].alt = btn.dataset.before; imgs[1].alt = btn.dataset.after;
-        ba.classList.remove('swapping');
-        setTimeout(hint, 250);
-      };
-      pre.src = base + '_antes.jpg'; pre2.src = base + '_depois.jpg';
-    });
-  });
-
-  // Dica automática na primeira vez que o palco aparece na tela
-  if (!('IntersectionObserver' in window)) return;
-  var io = new IntersectionObserver(function(entries){
-    if (!entries[0].isIntersecting) return;
-    io.disconnect();
-    setTimeout(hint, 300);
-  }, { threshold: 0.6 });
-  io.observe(ba);
-})();
-
-// Linha do tempo: o caminho vermelho acompanha a rolagem e acende cada passo
-(function(){
-  var wrap = document.getElementById('steps'), line = wrap.querySelector('.steps-line'),
-      steps = wrap.querySelectorAll('.step'), dots = wrap.querySelectorAll('.step-n'), ticking = false;
-  function centers(){ return Array.prototype.map.call(dots, function(d){ return d.parentNode.offsetTop + d.offsetTop + d.offsetHeight / 2; }); }
-  function layout(){
-    var c = centers();
-    line.style.top = c[0] + 'px';
-    line.style.height = (c[c.length - 1] - c[0]) + 'px';
-  }
-  function update(){
-    ticking = false;
-    var c = centers(), first = c[0], len = c[c.length - 1] - first;
-    // o caminho chega até a altura de 65% da tela
-    var reach = window.innerHeight * 0.65 - (wrap.getBoundingClientRect().top + first);
-    var p = reduceMotion ? 1 : Math.max(0, Math.min(1, reach / len));
-    wrap.style.setProperty('--progress', p);
-    wrap.style.setProperty('--spark', !reduceMotion && p > 0 && p < 1 ? 1 : 0);
-    steps.forEach(function(s, i){
-      var on = reduceMotion || reach >= c[i] - first;
-      // pulso uma vez, no momento em que o caminho chega no passo
-      if (on && !s.classList.contains('on') && !reduceMotion) {
-        s.classList.add('pulse');
-        setTimeout(function(){ s.classList.remove('pulse'); }, 950);
-      }
-      s.classList.toggle('on', on);
-    });
-  }
-  function onScroll(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-  layout(); update();
-  window.addEventListener('scroll', onScroll, { passive:true });
-  window.addEventListener('resize', function(){ layout(); onScroll(); });
-  window.addEventListener('load', function(){ layout(); update(); });
-})();
-
-// Depoimentos: baralho infinito. A carta de cima sai para o lado e volta pro fundo da pilha.
-(function(){
-  var stack = document.getElementById('t-stack'),
-      order = Array.prototype.slice.call(stack.querySelectorAll('.testimonial-card')),
-      busy = false, timer = null, inView = false, paused = false;
-
-  function paint(){ order.forEach(function(c, i){ c.dataset.depth = Math.min(i, 3); c.setAttribute('aria-hidden', i ? 'true' : 'false'); }); }
-  function fitHeight(){
-    stack.style.setProperty('--card-h', 'auto');
-    // teto: sem ele, um print longo deixa todos os curtos cheios de vazio
-    var h = 0; order.forEach(function(c){ h = Math.max(h, c.offsetHeight); }); h = Math.min(h, 480);
-    stack.style.setProperty('--stack-h', h + 'px');
-    stack.style.setProperty('--card-h', h + 'px');
-  }
-
-  // Próxima: a de cima voa para o lado (esquerda por padrão) e vai para o fim da fila
-  function next(dir){
-    if (busy) return; busy = true;
-    var top = order[0];
-    top.classList.remove('dragging'); top.style.transform = '';
-    top.classList.add(dir === 'right' ? 'leaving-right' : 'leaving');
-    setTimeout(function(){
-      order.push(order.shift());
-      top.classList.remove('leaving', 'leaving-right');
-      paint(); busy = false;
-    }, reduceMotion ? 0 : 450);
-  }
-  // Anterior: a última da fila entra voando de volta para o topo
-  function prev(){
-    if (busy) return; busy = true;
-    var card = order.pop(); order.unshift(card);
-    card.style.transition = 'none'; card.classList.add('leaving');
-    card.dataset.depth = 0; card.offsetHeight; // aplica a posição de saída sem animar
-    card.style.transition = ''; card.classList.remove('leaving');
-    paint();
-    setTimeout(function(){ busy = false; }, 450);
-  }
-
-  // Passa sozinho a cada 4,5 s, só quando o baralho está na tela e ninguém está mexendo
-  function schedule(){
-    clearInterval(timer);
-    if (!reduceMotion && inView && !paused) timer = setInterval(function(){ next(); }, 4500);
-  }
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function(e){ inView = e[0].isIntersecting; schedule(); }, { threshold: 0.4 }).observe(stack);
-  }
-  stack.addEventListener('mouseenter', function(){ paused = true; schedule(); });
-  stack.addEventListener('mouseleave', function(){ paused = false; schedule(); });
-
-  // Arrastar a carta de cima com o dedo ou mouse
-  var startX = null, dx = 0;
-  stack.addEventListener('pointerdown', function(e){
-    if (busy) return;
-    startX = e.clientX; dx = 0; paused = true; schedule();
-    order[0].classList.add('dragging'); stack.setPointerCapture(e.pointerId);
-  });
-  stack.addEventListener('pointermove', function(e){
-    if (startX === null) return;
-    dx = e.clientX - startX;
-    order[0].style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 18) + 'deg)';
-  });
-  function release(){
-    if (startX === null) return;
-    startX = null;
-    if (Math.abs(dx) > 70) next(dx > 0 ? 'right' : 'left');
-    else { order[0].classList.remove('dragging'); order[0].style.transform = ''; }
-    paused = false; schedule();
-  }
-  stack.addEventListener('pointerup', release);
-  stack.addEventListener('pointercancel', release);
-
-  document.getElementById('t-next').addEventListener('click', function(){ next(); schedule(); });
-  document.getElementById('t-prev').addEventListener('click', function(){ prev(); schedule(); });
-
-  paint();
-  order.forEach(function(c){ c.querySelector('img').addEventListener('load', fitHeight); });
-  window.addEventListener('resize', fitHeight);
-  fitHeight();
-})();
-
-// Perguntas frequentes
-document.querySelectorAll('.faq-item__q').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    var item = btn.closest('.faq-item'), wasOpen = item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(function(i){
-      i.classList.remove('open'); i.querySelector('.faq-item__q').setAttribute('aria-expanded', 'false');
-    });
-    if (!wasOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
   });
 });
+
+onScroll();
+}
 </script>
 </body>
 </html>
