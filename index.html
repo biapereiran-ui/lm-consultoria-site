@@ -26,7 +26,7 @@
 :root{
   --g:#284B48;--gd:#1B3532;--mint:#DDE7E4;--paper:#F7F5EF;--card:#FFFDF8;
   --gold:#B98A3E;--gold-l:#D9B26A;--gold-d:#8A6424;--ink:#1F2B2A;--soft:#55625F;--on:#C5D5D1;--cream:#F4F1EA;
-  --r:24px;--pad:clamp(20px,6vw,112px);--max:1240px;
+  --r:24px;--pad:clamp(20px,5vw,96px);--max:1520px;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box;min-width:0}
@@ -39,9 +39,11 @@ p{margin:0}
 a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-section{padding:clamp(72px,11vw,150px) 0;position:relative}
+section{padding:clamp(64px,8vw,120px) 0;position:relative}
+@media(min-width:901px){.mint+.mint{padding-top:clamp(16px,2vw,32px)}}
 .dark{background:var(--g);color:var(--cream)}.dark h2,.dark h3{color:var(--cream)}
 .mint{background:var(--mint)}
+.mint-l{background:#EEF3F1}
 .eb{font-weight:500;letter-spacing:.22em;text-transform:lowercase;font-size:clamp(14px,1.05vw,17px);color:var(--gold-d);margin-bottom:14px}
 .dark .eb{color:var(--gold-l)}
 .lead{color:var(--soft);font-size:clamp(17px,1.3vw,22px);max-width:36em;margin-top:18px}
@@ -86,9 +88,9 @@ section{padding:clamp(72px,11vw,150px) 0;position:relative}
 
 /* hero */
 .hero{min-height:100svh;padding:120px 0 60px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(120% 90% at 80% 30%,#2F5753 0%,var(--g) 45%,var(--gd) 100%)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:4vw;align-items:center;width:100%}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:3vw;align-items:center;width:100%}
 .hero .wrap>div:first-child{position:relative;z-index:2}
-.hero h1{font-size:clamp(44px,5.6vw,96px);font-weight:700;color:var(--cream)}
+.hero h1{font-size:clamp(44px,4.9vw,92px);font-weight:700;color:var(--cream)}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
 .hero h1 .w>span{display:inline-block;transform:translateY(110%);animation:wup .9s var(--ease) forwards;animation-delay:calc(var(--i)*90ms + 200ms)}
 .hero h1 em{font-style:italic;font-weight:600;color:var(--mint)}
@@ -103,7 +105,7 @@ section{padding:clamp(72px,11vw,150px) 0;position:relative}
 .mk polyline{fill:none;stroke:var(--cream);stroke-width:20;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.45,0,.2,1) .2s forwards}
 .mk .m1{opacity:.95}.mk .m2{opacity:.5}
 @keyframes draw{to{stroke-dashoffset:0}}
-.fig img{position:relative;z-index:1;height:96%;width:auto;max-width:none;clip-path:polygon(0 0,100% 0,100% 100%,24.6% 100%,24.6% 77.4%,0 77.4%);-webkit-mask-image:linear-gradient(#000 84%,transparent 100%);mask-image:linear-gradient(#000 84%,transparent 100%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.28));opacity:0;animation:photo 1.2s cubic-bezier(.45,0,.2,1) .6s forwards;will-change:transform}
+.fig img{position:relative;z-index:1;height:96%;width:auto;max-width:none;flex-shrink:0;aspect-ratio:745/980;clip-path:polygon(0 0,100% 0,100% 100%,24.6% 100%,24.6% 77.4%,0 77.4%);-webkit-mask-image:linear-gradient(#000 84%,transparent 100%);mask-image:linear-gradient(#000 84%,transparent 100%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.28));opacity:0;animation:photo 1.2s cubic-bezier(.45,0,.2,1) .6s forwards;will-change:transform}
 @keyframes photo{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 .cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:var(--on);font-size:13px;letter-spacing:.2em;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;animation:fade 1s 1.6s both}
 .cue i{width:22px;height:36px;border:1.5px solid currentColor;border-radius:12px;position:relative}
@@ -179,7 +181,7 @@ section{padding:clamp(72px,11vw,150px) 0;position:relative}
 .car:hover .track,.car:focus-within .track{animation-play-state:paused}
 .dp{flex:0 0 clamp(230px,20vw,320px);background:var(--card);border-radius:20px;padding:12px;border:1.5px solid #C6D5D1;align-self:flex-start;cursor:zoom-in;transition:transform .3s var(--ease),box-shadow .3s;text-align:left;font:inherit}
 .dp:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 20px 40px rgba(40,75,72,.15)}
-.dp img{width:100%;max-height:440px;object-fit:contain;object-position:top;border-radius:10px;background:#ECE8E0}
+.dp img{width:100%;height:clamp(300px,23vw,400px);object-fit:cover;object-position:top;border-radius:10px;background:#ECE8E0}
 .dp span{display:block;font:600 .85em 'Poppins';color:var(--g);margin:12px 4px 2px}
 
 /* faq */
@@ -248,7 +250,7 @@ footer .legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(221,231
   .res .ba{order:3;align-self:center;width:auto;margin-top:16px;height:calc(100svh - 68px - 76px - 290px);min-height:280px;max-height:620px}
   .res .thumbs{order:4;margin-top:14px}
   .res .hint{order:5;margin-top:8px}
-  .dp img{max-height:58svh}
+  .dp img{height:auto;max-height:58svh;object-fit:contain}
   .card{padding:20px}
   .menu-open .nav{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);color:var(--g);padding:8px var(--pad) 24px;box-shadow:0 20px 30px rgba(0,0,0,.12)}
   .menu-open .nav a{padding:16px 0;border-bottom:1px solid #E3E9E7;font-size:18px}
@@ -476,7 +478,7 @@ footer .legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(221,231
 </section>
 
 <!-- 8. DEPOIMENTOS -->
-<section class="mint" id="depoimentos">
+<section class="mint-l" id="depoimentos">
  <div class="wrap">
   <p class="eb rv">depoimentos</p>
   <h2 class="rv" style="--d:1">O que dizem os alunos</h2>
@@ -506,7 +508,6 @@ footer .legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(221,231
  <div class="wrap">
   <svg class="endmk mk" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="eL"><polygon points="0,30 77.4,30 104.7,170 0,170"/></clipPath><clipPath id="eR"><polygon points="77.4,30 200,30 200,170 104.7,170"/></clipPath></defs><polyline class="m1" clip-path="url(#eL)" pathLength="1" points="48,170 48,96 100,146 152,30 152,170"/><polyline class="m2" clip-path="url(#eR)" pathLength="1" points="48,170 48,96 100,146 152,30 152,170"/></svg>
   <h2 class="rv">Seu resultado começa agora.</h2>
-  <p class="lead rv" style="--d:1">Conta pra gente o seu objetivo. O Lucas te responde e monta o plano com você.</p>
   <a class="btn btn-gold rv wa-link" style="--d:2" href="#" data-msg="Oi, Lucas! Vim pelo site e quero começar meu acompanhamento.">Falar com o Lucas no WhatsApp <span class="arr">→</span></a>
  </div>
 </section>
