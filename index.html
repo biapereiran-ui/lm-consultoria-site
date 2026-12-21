@@ -39,7 +39,8 @@ p{margin:0}
 a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-section{padding:clamp(72px,11vw,150px) 0;position:relative}
+section{padding:clamp(64px,8vw,120px) 0;position:relative}
+@media(min-width:901px){.mint+.mint{padding-top:clamp(16px,2vw,32px)}}
 .dark{background:var(--g);color:var(--cream)}.dark h2,.dark h3{color:var(--cream)}
 .mint{background:var(--mint)}
 .eb{font-weight:500;letter-spacing:.22em;text-transform:lowercase;font-size:clamp(14px,1.05vw,17px);color:var(--gold-d);margin-bottom:14px}
@@ -179,7 +180,7 @@ section{padding:clamp(72px,11vw,150px) 0;position:relative}
 .car:hover .track,.car:focus-within .track{animation-play-state:paused}
 .dp{flex:0 0 clamp(230px,20vw,320px);background:var(--card);border-radius:20px;padding:12px;border:1.5px solid #C6D5D1;align-self:flex-start;cursor:zoom-in;transition:transform .3s var(--ease),box-shadow .3s;text-align:left;font:inherit}
 .dp:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 20px 40px rgba(40,75,72,.15)}
-.dp img{width:100%;max-height:440px;object-fit:contain;object-position:top;border-radius:10px;background:#ECE8E0}
+.dp img{width:100%;height:clamp(300px,23vw,400px);object-fit:cover;object-position:top;border-radius:10px;background:#ECE8E0}
 .dp span{display:block;font:600 .85em 'Poppins';color:var(--g);margin:12px 4px 2px}
 
 /* faq */
@@ -248,7 +249,7 @@ footer .legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(221,231
   .res .ba{order:3;align-self:center;width:auto;margin-top:16px;height:calc(100svh - 68px - 76px - 290px);min-height:280px;max-height:620px}
   .res .thumbs{order:4;margin-top:14px}
   .res .hint{order:5;margin-top:8px}
-  .dp img{max-height:58svh}
+  .dp img{height:auto;max-height:58svh;object-fit:contain}
   .card{padding:20px}
   .menu-open .nav{display:flex;position:fixed;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);color:var(--g);padding:8px var(--pad) 24px;box-shadow:0 20px 30px rgba(0,0,0,.12)}
   .menu-open .nav a{padding:16px 0;border-bottom:1px solid #E3E9E7;font-size:18px}
