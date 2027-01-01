@@ -7,9 +7,11 @@ create table public.site_contagem (
   primary key (dia, origem, evento)
 );
 
--- Ninguém lê nem escreve direto pelo site; só a função abaixo soma.
+-- Pelo site ninguém lê nem escreve direto: só a função abaixo soma.
+-- O Gestor lê pelo servidor (service role).
 alter table public.site_contagem enable row level security;
 revoke all on public.site_contagem from anon, authenticated;
+grant select on public.site_contagem to service_role;
 
 create function public.contar_site(p_evento text, p_origem text)
 returns void
@@ -40,3 +42,18 @@ $$;
 
 revoke all on function public.contar_site(text, text) from public;
 grant execute on function public.contar_site(text, text) to anon, authenticated;
+
+-- Leitura pro Gestor: uma linha por dia e anúncio (rodar no servidor).
+create view public.site_contagem_resumo with (security_invoker = true) as
+select
+  dia,
+  origem as anuncio,
+  coalesce(sum(total) filter (where evento = 'visita'), 0)::int     as visitas,
+  coalesce(sum(total) filter (where evento = 'automatico'), 0)::int as redirecionamentos,
+  coalesce(sum(total) filter (where evento = 'clique'), 0)::int     as cliques,
+  coalesce(sum(total) filter (where evento <> 'visita'), 0)::int    as idas_whatsapp
+from public.site_contagem
+group by dia, origem;
+
+revoke all on public.site_contagem_resumo from anon, authenticated;
+grant select on public.site_contagem_resumo to service_role;
