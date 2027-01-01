@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fale com o Lucas no WhatsApp | Medeiros · Treino &amp; Nutrição</title>
+<meta name="description" content="Consultoria online de treino e nutrição com Lucas Medeiros. Tire suas dúvidas direto no WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#284B48">
+<meta property="og:title" content="Fale com o Lucas no WhatsApp">
+<meta property="og:description" content="Consultoria online de treino e nutrição com Lucas Medeiros.">
+<meta property="og:image" content="https://www.lmconsultoria.fit/images/og-medeiros.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Página de passagem dos anúncios: abre o WhatsApp com a mensagem pronta. Cores do site. */
+:root{--g:#284B48;--gd:#1B3532;--gold:#B98A3E;--ink:#1F2B2A;--on:#C5D5D1;--cream:#F4F1EA}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:28px 24px 0;text-align:center;color:var(--cream);background:radial-gradient(120% 70% at 50% 65%,#2F5753 0%,var(--g) 45%,var(--gd) 100%) var(--gd);font:400 17px/1.5 'Jost',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.logo{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;text-align:left}
+.logo svg{height:34px;width:auto}
+.logo b{display:block;font:700 20px/.95 'Poppins',Arial,sans-serif}
+.logo i{display:block;margin-top:3px;font-style:normal;font-weight:300;font-size:10.5px;line-height:1;letter-spacing:.26em}
+main{width:100%;max-width:440px;margin-top:clamp(28px,6vh,56px)}
+h1{margin:0;font:700 clamp(30px,8.6vw,40px)/1.1 'Poppins',Arial,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+p{margin:14px auto 0;color:var(--on);max-width:24em}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;margin-top:26px;padding:0 24px;border-radius:999px;background:var(--gold);color:var(--ink);font:600 17px 'Poppins',Arial,sans-serif;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.nota{font-size:14px;text-wrap:balance;margin-top:14px}
+.foto{margin-top:auto;padding-top:20px;height:min(44svh,420px);display:flex;justify-content:center}
+.foto img{height:100%;clip-path:polygon(0 0,100% 0,100% 100%,24.6% 100%,24.6% 77.4%,0 77.4%);width:auto;display:block;-webkit-mask-image:linear-gradient(#000 80%,transparent 100%);mask-image:linear-gradient(#000 80%,transparent 100%)}
+</style>
+</head>
+<body>
+<a class="logo" href="/" aria-label="Medeiros, ir para o site">
+ <svg viewBox="36 22 128 152" aria-hidden="true"><defs><clipPath id="hL"><polygon points="0,30 77.4,30 104.7,170 0,170"/></clipPath><clipPath id="hR"><polygon points="77.4,30 200,30 200,170 104.7,170"/></clipPath></defs><polyline clip-path="url(#hL)" points="48,170 48,96 100,146 152,30 152,170" fill="none" stroke="currentColor" stroke-width="22" stroke-miterlimit="10"/><polyline clip-path="url(#hR)" points="48,170 48,96 100,146 152,30 152,170" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="22" stroke-miterlimit="10"/></svg>
+ <span><b>Medeiros</b><i>treino &amp; nutrição</i></span>
+</a>
+<main>
+ <h1>Vamos conversar no WhatsApp?</h1>
+ <p>O Lucas te explica como funciona o acompanhamento de treino e nutrição.</p>
+ <a class="btn" id="wa" href="https://wa.me/5521982621723?text=Oi%2C%20Lucas!%20Como%20funciona%20o%20seu%20acompanhamento%20e%20o%20que%20preciso%20fazer%20pra%20come%C3%A7ar%3F">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  Falar no WhatsApp
+ </a>
+ <p class="nota">O WhatsApp abre sozinho. Se não abrir, toque no botão.</p>
+</main>
+<div class="foto"><img src="/images/lucas.webp" alt="Lucas Medeiros" width="745" height="980"></div>
+<script>
+(() => {
+  const CONTADOR = 'https://hodrgbqhtiotyhnqlrtr.supabase.co/rest/v1/rpc/contar_site';
+  const CHAVE = 'sb_publishable_HDkPw7fuCkEUMyUjliHyXg_dxbv5lLv';
+  const ESPERA = 1500; // tempo pra pessoa ver a página antes de abrir o WhatsApp
+
+  const q = new URLSearchParams(location.search);
+  // De qual anúncio veio: /comecar?a=nome-do-anuncio
+  const origem = (q.get('a') || 'sem-nome').toLowerCase().replace(/[^a-z0-9_-]/g, '-').slice(0, 40);
+  const teste = q.has('teste'); // ?teste abre a página sem entrar na contagem
+
+  // Só soma +1. Não manda nome, telefone nem nada da pessoa. Se falhar, a página segue normal.
+  const contar = evento => {
+    if (teste) return;
+    try {
+      fetch(CONTADOR, {
+        method: 'POST', keepalive: true,
+        headers: {'Content-Type': 'application/json', apikey: CHAVE},
+        body: JSON.stringify({p_evento: evento, p_origem: origem}),
+      }).catch(() => {});
+    } catch (e) {}
+  };
+
+  const botao = document.getElementById('wa');
+  let timer;
+  botao.addEventListener('click', () => { clearTimeout(timer); contar('clique'); });
+
+  // Quem volta do WhatsApp pela seta não é contado de novo nem jogado de volta pra lá.
+  const nav = performance.getEntriesByType('navigation')[0];
+  if (nav && nav.type === 'back_forward') return;
+
+  contar('visita');
+  timer = setTimeout(() => { contar('automatico'); location.href = botao.href; }, ESPERA);
+})();
+</script>
+</body>
+</html>
